@@ -4,5 +4,5 @@ __pycache__/
 .venv/
 .pytest_cache/
 data/indexes/history.sqlite
-./notebooklm-mcp-cli
-./external/MinerU
+notebooklm-mcp-cli/
+.external/MinerU/
