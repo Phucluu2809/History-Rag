@@ -6,6 +6,16 @@
 **Scope:** Offline document intelligence, multi-index retrieval, grounded answering, verification, evaluation, deployment  
 **Core principle:** **Retrieve → Constrain → Verify → Abstain**
 
+> **Profile applicability notice (2026-07-18):** This is a historical,
+> project-specific design reference. Read it with
+> [`PROJECT_PROFILE.md`](PROJECT_PROFILE.md): the accepted profile selects
+> which capabilities and requirements are active. This document does not by
+> itself enable `Deferred`, `Disabled` or `Pending decision` capabilities. See
+> [`docs/adr/ADR-0001-document-governance-and-project-profile.md`](docs/adr/ADR-0001-document-governance-and-project-profile.md).
+> When it conflicts with the accepted profile, accepted ADRs or the current
+> D0-to-R1 implementation plan, those documents govern; this design remains a
+> historical/domain reference for the selected scope.
+
 ---
 
 # 1. Mục tiêu hệ thống
@@ -1478,6 +1488,12 @@ LLM-as-a-judge chỉ là metric phụ. Human-labeled gold evidence là chuẩn c
 ---
 
 # 26. Architecture Decision Records
+
+> **Legacy decision notice (2026-07-18):** The ADR-labelled sections below
+> preserve the reasoning of this historical design document. They are not
+> project-level `Accepted` ADRs until a decision is recorded with status under
+> [`docs/adr/`](docs/adr/). The accepted project profile and accepted ADRs have
+> higher precedence.
 
 ## ADR-001 — Native extraction first
 

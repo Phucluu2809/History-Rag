@@ -1,9 +1,4 @@
-"""Centralized application configuration.
-
-This module exposes a single global ``settings`` instance backed by
-``pydantic-settings``. Values are loaded from environment variables and an
-optional ``.env`` file at the workspace root.
-"""
+"""Central config for VietChronicle."""
 
 from pathlib import Path
 
@@ -12,33 +7,41 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Runtime settings for the Adaptive Hierarchical RAG system.
+    app_name: str = "VietChronicle"
+    environment: str = "local"
+    log_level: str = "INFO"
 
-    Attributes:
-        gemini_api_key: Gemini API key used by Gemini-backed components.
-        openai_api_key: OpenAI API key used by OpenAI-backed components.
-        data_dir: Root data directory.
-        raw_dir: Directory containing raw source assets.
-        interim_dir: Directory containing structured source intermediates.
-        knowledge_dir: Directory containing normalized historical knowledge.
-        indexes_dir: Directory containing rebuildable serving indexes.
-    """
+    gemini_api_key: str = Field(default="", repr=False)
+    openai_api_key: str = Field(default="", repr=False)
+    llm_provider: str = ""
+    embedding_model: str = ""
 
-    gemini_api_key: str = Field(default="", description="Gemini API key.")
-    openai_api_key: str = Field(default="", description="OpenAI API key.")
+    data_dir: Path = Path("data")
+    raw_dir: Path = Path("data/raw")
+    interim_dir: Path = Path("data/interim")
+    knowledge_dir: Path = Path("data/knowledge")
+    indexes_dir: Path = Path("data/indexes")
+    review_dir: Path = Path("data/review")
+    manifests_dir: Path = Path("data/manifests")
+    pdf_dir: Path = Path("data/raw/documents")
 
-    data_dir: Path = Field(default=Path("data"), description="Root data directory.")
-    raw_dir: Path = Field(default=Path("data/raw"), description="Raw input directory.")
-    interim_dir: Path = Field(default=Path("data/interim"), description="Structured source intermediates directory.")
-    knowledge_dir: Path = Field(default=Path("data/knowledge"), description="Historical knowledge directory.")
-    indexes_dir: Path = Field(default=Path("data/indexes"), description="Serving indexes directory.")
-    review_dir: Path = Field(default=Path("data/review"), description="Human-review queue directory.")
-    manifests_dir: Path = Field(default=Path("data/manifests"), description="Pipeline manifests directory.")
+    bm25_dir: Path = Path("data/indexes/bm25")
+    lancedb_dir: Path = Path("data/indexes/lancedb")
+    sqlite_path: Path = Path("data/indexes/history.sqlite")
+
+    prompts_dir: Path = Path("prompts")
+    configs_dir: Path = Path("configs")
+    reports_dir: Path = Path("reports")
+
+    max_query_rewrites: int = Field(default=2, ge=0)
+    max_alias_expansions: int = Field(default=2, ge=0)
+    max_retrieval_rounds: int = Field(default=3, ge=1)
+    max_answer_repairs: int = Field(default=1, ge=0)
 
     # Legacy aliases kept during migration.
-    parsed_dir: Path = Field(default=Path("data/interim"), description="Deprecated alias for interim_dir.")
-    processed_dir: Path = Field(default=Path("data/knowledge"), description="Deprecated alias for knowledge_dir.")
-    indices_dir: Path = Field(default=Path("data/indexes"), description="Deprecated alias for indexes_dir.")
+    parsed_dir: Path = Path("data/interim")
+    processed_dir: Path = Path("data/knowledge")
+    indices_dir: Path = Path("data/indexes")
 
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -46,6 +49,21 @@ class Settings(BaseSettings):
         case_sensitive=False,
         extra="ignore",
     )
+
+    def ensure_runtime_dirs(self) -> None:
+        for path in (
+            self.data_dir,
+            self.raw_dir,
+            self.interim_dir,
+            self.knowledge_dir,
+            self.indexes_dir,
+            self.review_dir,
+            self.manifests_dir,
+            self.bm25_dir,
+            self.lancedb_dir,
+            self.reports_dir,
+        ):
+            path.mkdir(parents=True, exist_ok=True)
 
 
 settings = Settings()

@@ -7,6 +7,21 @@
 **Primary objective:** Xây dựng hệ thống hỏi–đáp lịch sử có truy nguyên nguồn, hỗ trợ long-tail retrieval, exhaustive list queries, event deduplication, citation chính xác và safe abstention.  
 **Core principle:** **Retrieve → Constrain → Verify → Abstain**
 
+> **Profile applicability notice (2026-07-18):** This is a historical
+> project roadmap. The accepted [`PROJECT_PROFILE.md`](PROJECT_PROFILE.md)
+> determines which capabilities are actually in scope and may therefore change
+> sequencing in this plan. It must not be used to activate a `Deferred`,
+> `Disabled` or `Pending decision` capability. See
+> [`docs/adr/ADR-0001-document-governance-and-project-profile.md`](docs/adr/ADR-0001-document-governance-and-project-profile.md).
+>
+> **Operational-plan notice:** The proposed
+> [`docs/IMPLEMENTATION_PLAN_D0_R1.md`](docs/IMPLEMENTATION_PLAN_D0_R1.md)
+> defines the narrow D0-to-R1 delivery sequence once its profile and ADR gates
+> are accepted. This legacy roadmap remains a domain reference and does not
+> activate additional capabilities. Where this legacy document conflicts with
+> the accepted profile, accepted ADRs or the current D0-to-R1 plan, those
+> documents govern.
+
 ---
 
 # 0. Quy tắc nguồn chuẩn
@@ -24,7 +39,10 @@ risk
 release criteria
 ```
 
-`SYSTEM_DESIGN.md` là nguồn chuẩn cho:
+Trong phạm vi D0-to-R1, danh sách ưu tiên ở
+`docs/IMPLEMENTATION_PLAN_D0_R1.md` và `PROJECT_PROFILE.md` được áp dụng trước.
+Phần còn lại của tài liệu legacy này chỉ là design reference. Theo đó,
+`SYSTEM_DESIGN.md` là design reference cho:
 
 ```text
 system architecture
@@ -37,9 +55,10 @@ deployment architecture
 architecture decisions
 ```
 
-Khi có khác biệt giữa hai tài liệu:
-
-> **`SYSTEM_DESIGN.md` được ưu tiên đối với mọi quyết định kiến trúc.**
+Khi có khác biệt giữa hai tài liệu, `PROJECT_PROFILE.md`, ADR `Accepted` và
+kế hoạch D0-to-R1 hiện hành được ưu tiên. Nếu các tài liệu đó không quyết định
+điểm đang xét, có thể tham khảo `SYSTEM_DESIGN.md` như một domain reference;
+nó không tự kích hoạt capability hoặc áp đặt kiến trúc ngoài profile.
 
 Tài liệu này phải tuân thủ các quy ước đã chốt trong `SYSTEM_DESIGN.md`:
 
@@ -2665,7 +2684,9 @@ Dự án hoàn thành ở mức Portfolio MVP khi:
 # 30. Checklist trước khi bắt đầu code
 
 ```text
-[ ] SYSTEM_DESIGN.md được chốt là source of truth
+[ ] PROJECT_PROFILE.md đã được chấp thuận và chọn capability cho task
+[ ] ADR `Accepted` liên quan đã được đọc
+[ ] SYSTEM_DESIGN.md được dùng làm design reference trong phạm vi profile
 [ ] Repository dùng src/vietchronicle
 [ ] Data zones dùng raw/interim/knowledge/indexes
 [ ] Runtime prompts dùng prompts/
@@ -2682,7 +2703,8 @@ Dự án hoàn thành ở mức Portfolio MVP khi:
 
 # 31. Kết luận
 
-Master Plan này triển khai đúng kiến trúc đã chốt trong `SYSTEM_DESIGN.md`.
+Master Plan này mô tả cách triển khai kiến trúc lịch sử trong phạm vi do
+`PROJECT_PROFILE.md` và ADR `Accepted` lựa chọn.
 
 Luồng xây dựng:
 
