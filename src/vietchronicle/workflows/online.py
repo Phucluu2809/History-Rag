@@ -1,1 +1,0 @@
-"""VietChronicle scaffold module."""
