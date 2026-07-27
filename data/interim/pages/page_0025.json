@@ -1,0 +1,30 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+  "page_id": "page-c801959be910f80581fe",
+  "page_number": 25,
+  "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 386,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "page_number": 25,
+      "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-77ae8525b9d763d7ea89",
+      "start_char": 0
+    }
+  ],
+  "warnings": []
+}

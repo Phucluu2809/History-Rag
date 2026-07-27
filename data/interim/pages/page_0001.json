@@ -1,0 +1,16 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "",
+  "page_id": "page-def678a4d98f5a76c611",
+  "page_number": 1,
+  "raw_text": "",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [],
+  "warnings": [
+    "empty_text_page"
+  ]
+}

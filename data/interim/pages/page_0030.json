@@ -1,0 +1,30 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+  "page_id": "page-45ccc2faf8234992953c",
+  "page_number": 30,
+  "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1073,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "page_number": 30,
+      "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-45be09e58d3cb61d0453",
+      "start_char": 0
+    }
+  ],
+  "warnings": []
+}

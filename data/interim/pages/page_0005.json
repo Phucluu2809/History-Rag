@@ -1,0 +1,30 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "Đại Việt Sử Ký Toàn Thư\nLê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên... soạn thảo\n(1272 - 1697).\nViện Khoa Học Xã Hội Việt Nam dịch (1985 - 1992).\nNhà xuất bản Khoa Học Xã Hội (Hà Nội) ấn hành\n(1993).\nMục lục\nLời giới thiệu\n (Nguyễn Khánh Toàn)\nLời nhà xuất bản\nTÁC GIẢ - VĂN BẢN - TÁC PHẨM\n (GS PHAN HUY\nLÊ)\nDVSK Ngoại Kỷ Toàn Thư 1\n: Hồng Bàng, An Dương\nVương\nDVSK Ngoại Kỷ Toàn Thư 2\n: Kỷ Nhà Triệu (207 - 110\nTCN)\nDVSK Ngoại Kỷ Toàn Thư 3\n: Kỷ Thuộc Hán (110\nTCN - 226)",
+  "page_id": "page-a50be3276a87f1de813f",
+  "page_number": 5,
+  "raw_text": "Đại Việt Sử Ký Toàn Thư\nLê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên... soạn thảo\n(1272 - 1697).\nViện Khoa Học Xã Hội Việt Nam dịch (1985 - 1992).\nNhà xuất bản Khoa Học Xã Hội (Hà Nội) ấn hành\n(1993).\nMục lục\nLời giới thiệu\n (Nguyễn Khánh Toàn)\nLời nhà xuất bản\nTÁC GIẢ - VĂN BẢN - TÁC PHẨM\n (GS PHAN HUY\nLÊ)\nDVSK Ngoại Kỷ Toàn Thư 1\n: Hồng Bàng, An Dương\nVương \nDVSK Ngoại Kỷ Toàn Thư 2\n: Kỷ Nhà Triệu (207 - 110\nTCN)\nDVSK Ngoại Kỷ Toàn Thư 3\n: Kỷ Thuộc Hán (110\nTCN - 226)",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 468,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Đại Việt Sử Ký Toàn Thư\nLê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên... soạn thảo\n(1272 - 1697).\nViện Khoa Học Xã Hội Việt Nam dịch (1985 - 1992).\nNhà xuất bản Khoa Học Xã Hội (Hà Nội) ấn hành\n(1993).\nMục lục\nLời giới thiệu\n (Nguyễn Khánh Toàn)\nLời nhà xuất bản\nTÁC GIẢ - VĂN BẢN - TÁC PHẨM\n (GS PHAN HUY\nLÊ)\nDVSK Ngoại Kỷ Toàn Thư 1\n: Hồng Bàng, An Dương\nVương\nDVSK Ngoại Kỷ Toàn Thư 2\n: Kỷ Nhà Triệu (207 - 110\nTCN)\nDVSK Ngoại Kỷ Toàn Thư 3\n: Kỷ Thuộc Hán (110\nTCN - 226)",
+      "page_number": 5,
+      "raw_text": "Đại Việt Sử Ký Toàn Thư\nLê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên... soạn thảo\n(1272 - 1697).\nViện Khoa Học Xã Hội Việt Nam dịch (1985 - 1992).\nNhà xuất bản Khoa Học Xã Hội (Hà Nội) ấn hành\n(1993).\nMục lục\nLời giới thiệu\n (Nguyễn Khánh Toàn)\nLời nhà xuất bản\nTÁC GIẢ - VĂN BẢN - TÁC PHẨM\n (GS PHAN HUY\nLÊ)\nDVSK Ngoại Kỷ Toàn Thư 1\n: Hồng Bàng, An Dương\nVương \nDVSK Ngoại Kỷ Toàn Thư 2\n: Kỷ Nhà Triệu (207 - 110\nTCN)\nDVSK Ngoại Kỷ Toàn Thư 3\n: Kỷ Thuộc Hán (110\nTCN - 226)",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-97fe3ed42fe51e2f8f0b",
+      "start_char": 0
+    }
+  ],
+  "warnings": []
+}

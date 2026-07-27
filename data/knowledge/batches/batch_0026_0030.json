@@ -1,0 +1,744 @@
+{
+  "batch_context_id": "batch-context-46fffc0d47d9303e250d",
+  "batch_id": "batch-dvsktt-0026-0030",
+  "claim_attempt": 2,
+  "claim_token": "32fd8f4ec5514d2b9528de3ff1e1c62c",
+  "claim_worker_id": "codex-worker",
+  "created_at": "2026-07-27T06:02:30.828467Z",
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "entity_mentions": [
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-ee24a7fb595b0b4df29a",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Đế Minh"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-d1ab90614518475cc8be",
+      "entity_type": "ruler",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Kinh Dương Vương"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-7aecbc8849287d8f2450",
+      "entity_type": "polity",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Xích Quỷ"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-fb95ca01ac45a952082a",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Thần\nLong"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-a3d23a3c25e1d1b308fa",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Động Đình Quân"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-55bac24adeb0a85e1e5e",
+      "entity_type": "ruler",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Lạc Long Quân"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-9283fb65c6e9f1c5da50",
+      "entity_type": "ruler",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 946,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "page_number": 29,
+          "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-b2e7a848aa17bef5e4dd",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Hùng Vương"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-df7ff3598db0dc48dd7a",
+      "entity_type": "polity",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 946,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "page_number": 29,
+          "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-b2e7a848aa17bef5e4dd",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Văn Lang"
+    },
+    {
+      "canonical_entity_id": null,
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_id": "entity-mention-e65ad379dfb03651c338",
+      "entity_type": "place",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 946,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "page_number": 29,
+          "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-b2e7a848aa17bef5e4dd",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "surface_text": "Phong Châu"
+    }
+  ],
+  "event_mentions": [],
+  "evidence": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 766,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "page_number": 26,
+      "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-9858ed146d9b3e5fc63b",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 928,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "page_number": 27,
+      "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-db2eaa6610afa5c76070",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 946,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "page_number": 29,
+      "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-b2e7a848aa17bef5e4dd",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1073,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "page_number": 30,
+      "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-45be09e58d3cb61d0453",
+      "start_char": 0
+    }
+  ],
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "facts": [
+    {
+      "canonical_claim": "Đế Minh phong Lộc Tục làm Kinh Dương Vương, cai quản phương Nam với nước gọi là Xích Quỷ.",
+      "confidence": 0.97,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_ids": [
+        "entity-mention-ee24a7fb595b0b4df29a",
+        "entity-mention-d1ab90614518475cc8be",
+        "entity-mention-7aecbc8849287d8f2450"
+      ],
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 766,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+          "page_number": 26,
+          "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-9858ed146d9b3e5fc63b",
+          "start_char": 0
+        },
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "evidence_span_ids": [
+        "span-9858ed146d9b3e5fc63b",
+        "span-db2eaa6610afa5c76070"
+      ],
+      "extraction_method": "manual-codex-pilot",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "fact_id": "fact-2b016cf0806cb2fd04f3",
+      "hierarchy_context": null,
+      "hierarchy_node_id": "hierarchy-40c870480b7cbb73b96d",
+      "place_mention_ids": [
+        "entity-mention-7aecbc8849287d8f2450"
+      ],
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "temporal_expression_ids": [],
+      "topic_labels": [
+        "political_geography",
+        "rulership"
+      ]
+    },
+    {
+      "canonical_claim": "Kinh Dương Vương lấy Thần Long, con gái Động Đình Quân, và sinh ra Lạc Long Quân.",
+      "confidence": 0.99,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_ids": [
+        "entity-mention-d1ab90614518475cc8be",
+        "entity-mention-fb95ca01ac45a952082a",
+        "entity-mention-a3d23a3c25e1d1b308fa",
+        "entity-mention-55bac24adeb0a85e1e5e"
+      ],
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "evidence_span_ids": [
+        "span-db2eaa6610afa5c76070"
+      ],
+      "extraction_method": "manual-codex-pilot",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "fact_id": "fact-9b1be8721b311cb9c2b5",
+      "hierarchy_context": null,
+      "hierarchy_node_id": "hierarchy-40c870480b7cbb73b96d",
+      "place_mention_ids": [],
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "temporal_expression_ids": [],
+      "topic_labels": [
+        "genealogy"
+      ]
+    },
+    {
+      "canonical_claim": "Hùng Vương lên ngôi, đặt quốc hiệu là Văn Lang và đóng đô tại Phong Châu.",
+      "confidence": 0.98,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "entity_mention_ids": [
+        "entity-mention-9283fb65c6e9f1c5da50",
+        "entity-mention-df7ff3598db0dc48dd7a",
+        "entity-mention-e65ad379dfb03651c338"
+      ],
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 946,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "page_number": 29,
+          "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-b2e7a848aa17bef5e4dd",
+          "start_char": 0
+        }
+      ],
+      "evidence_span_ids": [
+        "span-b2e7a848aa17bef5e4dd"
+      ],
+      "extraction_method": "manual-codex-pilot",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "fact_id": "fact-ef6bda8b11d38c0f31f0",
+      "hierarchy_context": null,
+      "hierarchy_node_id": "hierarchy-40c870480b7cbb73b96d",
+      "place_mention_ids": [
+        "entity-mention-e65ad379dfb03651c338"
+      ],
+      "review_status": "VALIDATED",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "temporal_expression_ids": [],
+      "topic_labels": [
+        "state_formation",
+        "political_geography"
+      ]
+    }
+  ],
+  "hierarchy_state": {
+    "current_chronicle": "Kỷ Hồng Bàng Thị",
+    "current_dynasty": null,
+    "current_regnal_era": null,
+    "current_ruler": "Hùng Vương",
+    "current_section": "Đại Việt Sử Ký Ngoại Kỷ Toàn Thư",
+    "current_volume": "Quyển I",
+    "document_id": "document-dvsktt",
+    "document_version_id": "document-version-66aaeef47228c52e0cea",
+    "evidence": [
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 766,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+        "page_number": 26,
+        "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-9858ed146d9b3e5fc63b",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 946,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+        "page_number": 29,
+        "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-b2e7a848aa17bef5e4dd",
+        "start_char": 0
+      }
+    ],
+    "extractor_name": "vietchronicle-persistent-batch",
+    "extractor_version": "1.0.0",
+    "hierarchy_node_id": null,
+    "hierarchy_state_id": "hierarchy-40c870480b7cbb73b96d",
+    "schema_version": "1.0",
+    "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2"
+  },
+  "input_context_id": "context-abae3693ce4b85c9c672",
+  "next_context": {
+    "active_entities": [
+      "Hùng Vương",
+      "Văn Lang",
+      "Phong Châu"
+    ],
+    "context_id": "context-abae3693ce4b85c9c672",
+    "current_chronicle": "Kỷ Hồng Bàng Thị",
+    "current_dynasty": null,
+    "current_regnal_era": null,
+    "current_ruler": "Hùng Vương",
+    "current_section": "Đại Việt Sử Ký Ngoại Kỷ Toàn Thư",
+    "current_volume": "Quyển I",
+    "document_id": "document-dvsktt",
+    "document_version_id": "document-version-66aaeef47228c52e0cea",
+    "evidence": [
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 766,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+        "page_number": 26,
+        "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-9858ed146d9b3e5fc63b",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 928,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+        "page_number": 27,
+        "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-db2eaa6610afa5c76070",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 946,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+        "page_number": 29,
+        "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-b2e7a848aa17bef5e4dd",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 1073,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+        "page_number": 30,
+        "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-45be09e58d3cb61d0453",
+        "start_char": 0
+      }
+    ],
+    "extractor_name": "vietchronicle-persistent-batch",
+    "extractor_version": "1.0.0",
+    "last_completed_page": 30,
+    "last_fact_id": "fact-ef6bda8b11d38c0f31f0",
+    "next_page": 31,
+    "normalization_decisions": [
+      "Unicode NFC and line-ending normalization only; no source-content repair."
+    ],
+    "open_spans": [
+      {
+        "continuation_expected_page": 31,
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "evidence": [
+          {
+            "document_id": "document-dvsktt",
+            "document_version_id": "document-version-66aaeef47228c52e0cea",
+            "end_char": 1073,
+            "extractor_name": "vietchronicle-persistent-batch",
+            "extractor_version": "1.0.0",
+            "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+            "page_number": 30,
+            "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+            "schema_version": "1.0",
+            "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+            "source_type": "unknown",
+            "span_id": "span-45be09e58d3cb61d0453",
+            "start_char": 0
+          }
+        ],
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "last_seen_page": 30,
+        "open_span_id": "open-span-1be40969e98006ade500",
+        "originating_batch_id": "batch-dvsktt-0026-0030",
+        "raw_fragment": "Đời Hùng Vương thứ 6, ở hương Phù Đổng, bộ",
+        "resolved_by_batch_id": null,
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "span_kind": "chronicle_narrative",
+        "start_page": 30,
+        "status": "OPEN"
+      }
+    ],
+    "review_notes": [
+      "The Phù Đổng narrative begins on target page 30 and remains open for ownership by the batch containing its ending evidence page."
+    ],
+    "schema_version": "1.0",
+    "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+    "updated_at": "2026-07-27T06:02:30.828467Z"
+  },
+  "open_spans": [
+    {
+      "continuation_expected_page": 31,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 1073,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+          "page_number": 30,
+          "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-45be09e58d3cb61d0453",
+          "start_char": 0
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "last_seen_page": 30,
+      "open_span_id": "open-span-1be40969e98006ade500",
+      "originating_batch_id": "batch-dvsktt-0026-0030",
+      "raw_fragment": "Đời Hùng Vương thứ 6, ở hương Phù Đổng, bộ",
+      "resolved_by_batch_id": null,
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "span_kind": "chronicle_narrative",
+      "start_page": 30,
+      "status": "OPEN"
+    }
+  ],
+  "output_id": "batch-output-c79ca7166672c0b7ee6b",
+  "packet_content_hash": "abfaa085ffa26c76300604cdd40cfcd7e6cb971c2c13a48939a41448555641ff",
+  "resolved_open_span_fact_ids": {},
+  "resolved_open_span_ids": [],
+  "review_items": [],
+  "review_required": false,
+  "run_id": "run-00d8dabca43cff5149b2",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "target_page_range": {
+    "end_page": 30,
+    "start_page": 26
+  },
+  "temporal_expressions": [],
+  "validation_issues": []
+}

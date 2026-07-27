@@ -3,3 +3,4 @@ pydantic-settings>=2.0.0
 loguru>=0.7.0
 pytest>=8.0.0
 pymupdf4llm>=0.0.17
+PyPDF2>=3.0.0,<4.0.0

@@ -1,0 +1,30 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+  "page_id": "page-aa86d58826233d40d5a7",
+  "page_number": 29,
+  "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 946,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "page_number": 29,
+      "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-b2e7a848aa17bef5e4dd",
+      "start_char": 0
+    }
+  ],
+  "warnings": []
+}

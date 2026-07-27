@@ -1,0 +1,30 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+  "page_id": "page-0f6215c8fde2fe91a951",
+  "page_number": 31,
+  "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1063,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "page_number": 31,
+      "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-c21280cfc7fa1d6d6048",
+      "start_char": 0
+    }
+  ],
+  "warnings": []
+}

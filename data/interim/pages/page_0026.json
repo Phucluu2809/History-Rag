@@ -1,0 +1,30 @@
+{
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+  "page_id": "page-db143b941b2f9f09ad07",
+  "page_number": 26,
+  "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 766,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "page_number": 26,
+      "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-9858ed146d9b3e5fc63b",
+      "start_char": 0
+    }
+  ],
+  "warnings": []
+}

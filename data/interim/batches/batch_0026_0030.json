@@ -1,0 +1,2056 @@
+{
+  "batch_context": {
+    "batch_context_id": "batch-context-46fffc0d47d9303e250d",
+    "batch_id": "batch-dvsktt-0026-0030",
+    "context_after_page_numbers": [
+      31
+    ],
+    "context_before_page_numbers": [
+      25
+    ],
+    "document_id": "document-dvsktt",
+    "document_version_id": "document-version-66aaeef47228c52e0cea",
+    "evidence": [
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 386,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+        "page_number": 25,
+        "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-77ae8525b9d763d7ea89",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 766,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+        "page_number": 26,
+        "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-9858ed146d9b3e5fc63b",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 928,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+        "page_number": 27,
+        "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-db2eaa6610afa5c76070",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 1034,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n\n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n\n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n\n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+        "page_number": 28,
+        "raw_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n \n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n \n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n \n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-c63204cd3d662be88bc2",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 946,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+        "page_number": 29,
+        "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-b2e7a848aa17bef5e4dd",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 1073,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+        "page_number": 30,
+        "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-45be09e58d3cb61d0453",
+        "start_char": 0
+      },
+      {
+        "document_id": "document-dvsktt",
+        "document_version_id": "document-version-66aaeef47228c52e0cea",
+        "end_char": 1063,
+        "extractor_name": "vietchronicle-persistent-batch",
+        "extractor_version": "1.0.0",
+        "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+        "page_number": 31,
+        "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+        "schema_version": "1.0",
+        "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+        "source_type": "unknown",
+        "span_id": "span-c21280cfc7fa1d6d6048",
+        "start_char": 0
+      }
+    ],
+    "extractor_name": "vietchronicle-persistent-batch",
+    "extractor_version": "1.0.0",
+    "open_span_ids": [],
+    "ownership_rule": "ending_evidence_page",
+    "processing_context_id": "context-abae3693ce4b85c9c672",
+    "schema_version": "1.0",
+    "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+    "target_page_numbers": [
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "batch_id": "batch-dvsktt-0026-0030",
+  "claim_attempt": 2,
+  "claim_token": "32fd8f4ec5514d2b9528de3ff1e1c62c",
+  "claim_worker_id": "codex-worker",
+  "content_hash": "abfaa085ffa26c76300604cdd40cfcd7e6cb971c2c13a48939a41448555641ff",
+  "context_after": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "page_id": "page-0f6215c8fde2fe91a951",
+      "page_number": 31,
+      "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 1063,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+          "page_number": 31,
+          "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-c21280cfc7fa1d6d6048",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "context_before": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "page_id": "page-c801959be910f80581fe",
+      "page_number": 25,
+      "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 386,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+          "page_number": 25,
+          "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-77ae8525b9d763d7ea89",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "created_at": "2026-07-27T05:58:19.771202Z",
+  "current_context": {
+    "active_entities": [],
+    "context_id": "context-abae3693ce4b85c9c672",
+    "current_chronicle": null,
+    "current_dynasty": null,
+    "current_regnal_era": null,
+    "current_ruler": null,
+    "current_section": null,
+    "current_volume": null,
+    "document_id": "document-dvsktt",
+    "document_version_id": "document-version-66aaeef47228c52e0cea",
+    "evidence": [],
+    "extractor_name": "vietchronicle-persistent-batch",
+    "extractor_version": "1.0.0",
+    "last_completed_page": 0,
+    "last_fact_id": null,
+    "next_page": 1,
+    "normalization_decisions": [],
+    "open_spans": [],
+    "review_notes": [],
+    "schema_version": "1.0",
+    "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+    "updated_at": "2026-07-27T05:58:19.536376Z"
+  },
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "evidence": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 386,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "page_number": 25,
+      "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-77ae8525b9d763d7ea89",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 766,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "page_number": 26,
+      "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-9858ed146d9b3e5fc63b",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 928,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "page_number": 27,
+      "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-db2eaa6610afa5c76070",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1034,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n\n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n\n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n\n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+      "page_number": 28,
+      "raw_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n \n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n \n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n \n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-c63204cd3d662be88bc2",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 946,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "page_number": 29,
+      "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-b2e7a848aa17bef5e4dd",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1073,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "page_number": 30,
+      "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-45be09e58d3cb61d0453",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1063,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "page_number": 31,
+      "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-c21280cfc7fa1d6d6048",
+      "start_char": 0
+    }
+  ],
+  "extraction_rules": [
+    "FactUnit là mệnh đề lịch sử có thể kiểm chứng độc lập; không mặc định mỗi câu là một fact.",
+    "Giữ raw evidence nguyên văn trong SourceSpan; canonical_claim chỉ là mệnh đề dẫn xuất.",
+    "Không tự sửa tên riêng, năm tháng, địa danh, từ bị dính, dị bản, chú thích hoặc nội dung sử liệu.",
+    "Ownership dùng ending_evidence_page: record chỉ thuộc batch khi evidence kết thúc trong target pages.",
+    "Context-only evidence không được sinh fact hoặc mention trùng lặp.",
+    "Nội dung bắt đầu trong target và tiếp tục qua context_after phải thành OpenSpan, chưa thành FactUnit.",
+    "Phân biệt chronicle_narrative, historian_commentary, editorial_note, footnote, heading, ruler_biography và temporal_heading.",
+    "Nếu không chắc chắn, giảm confidence, đặt REVIEW_REQUIRED và tạo ReviewItem; không đoán.",
+    "Zero facts là kết quả hợp lệ."
+  ],
+  "extractor_name": "vietchronicle-persistent-batch",
+  "extractor_version": "1.0.0",
+  "normalized_text": "[CONTEXT_BEFORE PAGE 25]\ntất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.\n\n[TARGET PAGE 26]\nĐ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ\n\n[TARGET PAGE 27]\nLĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung\n\n[TARGET PAGE 28]\nhợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n\n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n\n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n\n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám\n\n[TARGET PAGE 29]\nNgoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,\n\n[TARGET PAGE 30]\nđời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết\n\n[CONTEXT_AFTER PAGE 31]\nrất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+  "open_spans": [],
+  "output_schema": {
+    "$defs": {
+      "ContentType": {
+        "description": "Minimum source-content taxonomy required by the extraction contract.",
+        "enum": [
+          "chronicle_narrative",
+          "historian_commentary",
+          "editorial_note",
+          "footnote",
+          "heading",
+          "ruler_biography",
+          "temporal_heading",
+          "unknown"
+        ],
+        "title": "ContentType",
+        "type": "string"
+      },
+      "EntityMention": {
+        "additionalProperties": false,
+        "description": "A source-grounded mention without forced entity resolution.",
+        "properties": {
+          "canonical_entity_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Canonical Entity Id"
+          },
+          "confidence": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Confidence",
+            "type": "number"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "entity_mention_id": {
+            "minLength": 1,
+            "title": "Entity Mention Id",
+            "type": "string"
+          },
+          "entity_type": {
+            "minLength": 1,
+            "title": "Entity Type",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "review_status": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/ReviewStatus"
+              }
+            ],
+            "default": "VALIDATED"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "surface_text": {
+            "minLength": 1,
+            "title": "Surface Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "entity_mention_id",
+          "surface_text",
+          "entity_type",
+          "confidence"
+        ],
+        "title": "EntityMention",
+        "type": "object"
+      },
+      "EventMention": {
+        "additionalProperties": false,
+        "description": "A non-canonicalized event mention grounded in source spans.",
+        "properties": {
+          "confidence": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Confidence",
+            "type": "number"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "entity_mention_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Entity Mention Ids",
+            "type": "array"
+          },
+          "event_mention_id": {
+            "minLength": 1,
+            "title": "Event Mention Id",
+            "type": "string"
+          },
+          "event_type": {
+            "minLength": 1,
+            "title": "Event Type",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "place_mention_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Place Mention Ids",
+            "type": "array"
+          },
+          "review_status": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/ReviewStatus"
+              }
+            ],
+            "default": "VALIDATED"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "temporal_expression_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Temporal Expression Ids",
+            "type": "array"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "event_mention_id",
+          "event_type",
+          "confidence"
+        ],
+        "title": "EventMention",
+        "type": "object"
+      },
+      "FactUnit": {
+        "additionalProperties": false,
+        "description": "An independently verifiable historical proposition, not raw evidence.",
+        "properties": {
+          "canonical_claim": {
+            "minLength": 1,
+            "title": "Canonical Claim",
+            "type": "string"
+          },
+          "confidence": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Confidence",
+            "type": "number"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "entity_mention_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Entity Mention Ids",
+            "type": "array"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "evidence_span_ids": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "title": "Evidence Span Ids",
+            "type": "array"
+          },
+          "extraction_method": {
+            "minLength": 1,
+            "title": "Extraction Method",
+            "type": "string"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "fact_id": {
+            "minLength": 1,
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "hierarchy_context": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/HierarchyState"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "hierarchy_node_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Hierarchy Node Id"
+          },
+          "place_mention_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Place Mention Ids",
+            "type": "array"
+          },
+          "review_status": {
+            "$ref": "#/$defs/ReviewStatus"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "temporal_expression_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Temporal Expression Ids",
+            "type": "array"
+          },
+          "topic_labels": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Topic Labels",
+            "type": "array"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "fact_id",
+          "canonical_claim",
+          "evidence_span_ids",
+          "confidence",
+          "review_status",
+          "extraction_method"
+        ],
+        "title": "FactUnit",
+        "type": "object"
+      },
+      "HierarchyState": {
+        "additionalProperties": false,
+        "description": "Structural location carried between batches.",
+        "properties": {
+          "current_chronicle": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Chronicle"
+          },
+          "current_dynasty": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Dynasty"
+          },
+          "current_regnal_era": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Regnal Era"
+          },
+          "current_ruler": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Ruler"
+          },
+          "current_section": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Section"
+          },
+          "current_volume": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Volume"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "hierarchy_node_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Hierarchy Node Id"
+          },
+          "hierarchy_state_id": {
+            "minLength": 1,
+            "title": "Hierarchy State Id",
+            "type": "string"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "hierarchy_state_id"
+        ],
+        "title": "HierarchyState",
+        "type": "object"
+      },
+      "IssueSeverity": {
+        "description": "Validation issue severity.",
+        "enum": [
+          "INFO",
+          "WARNING",
+          "ERROR"
+        ],
+        "title": "IssueSeverity",
+        "type": "string"
+      },
+      "JsonValue": {},
+      "OpenSpan": {
+        "additionalProperties": false,
+        "description": "Incomplete content that must survive into a later batch.",
+        "properties": {
+          "continuation_expected_page": {
+            "minimum": 1,
+            "title": "Continuation Expected Page",
+            "type": "integer"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "last_seen_page": {
+            "minimum": 1,
+            "title": "Last Seen Page",
+            "type": "integer"
+          },
+          "open_span_id": {
+            "minLength": 1,
+            "title": "Open Span Id",
+            "type": "string"
+          },
+          "originating_batch_id": {
+            "minLength": 1,
+            "title": "Originating Batch Id",
+            "type": "string"
+          },
+          "raw_fragment": {
+            "title": "Raw Fragment",
+            "type": "string"
+          },
+          "resolved_by_batch_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Resolved By Batch Id"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "span_kind": {
+            "$ref": "#/$defs/ContentType"
+          },
+          "start_page": {
+            "minimum": 1,
+            "title": "Start Page",
+            "type": "integer"
+          },
+          "status": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/OpenSpanStatus"
+              }
+            ],
+            "default": "OPEN"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "open_span_id",
+          "span_kind",
+          "start_page",
+          "last_seen_page",
+          "continuation_expected_page",
+          "raw_fragment",
+          "originating_batch_id"
+        ],
+        "title": "OpenSpan",
+        "type": "object"
+      },
+      "OpenSpanStatus": {
+        "description": "Lifecycle state of a cross-batch source span.",
+        "enum": [
+          "OPEN",
+          "RESOLVED"
+        ],
+        "title": "OpenSpanStatus",
+        "type": "string"
+      },
+      "PageRange": {
+        "additionalProperties": false,
+        "description": "A 1-based inclusive target page range.",
+        "properties": {
+          "end_page": {
+            "minimum": 1,
+            "title": "End Page",
+            "type": "integer"
+          },
+          "start_page": {
+            "minimum": 1,
+            "title": "Start Page",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "start_page",
+          "end_page"
+        ],
+        "title": "PageRange",
+        "type": "object"
+      },
+      "ProcessingContext": {
+        "additionalProperties": false,
+        "description": "Compact projection needed to continue the immediately following batch.",
+        "properties": {
+          "active_entities": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 50,
+            "title": "Active Entities",
+            "type": "array"
+          },
+          "context_id": {
+            "minLength": 1,
+            "title": "Context Id",
+            "type": "string"
+          },
+          "current_chronicle": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Chronicle"
+          },
+          "current_dynasty": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Dynasty"
+          },
+          "current_regnal_era": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Regnal Era"
+          },
+          "current_ruler": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Ruler"
+          },
+          "current_section": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Section"
+          },
+          "current_volume": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Current Volume"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "last_completed_page": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Last Completed Page",
+            "type": "integer"
+          },
+          "last_fact_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Last Fact Id"
+          },
+          "next_page": {
+            "default": 1,
+            "minimum": 1,
+            "title": "Next Page",
+            "type": "integer"
+          },
+          "normalization_decisions": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 50,
+            "title": "Normalization Decisions",
+            "type": "array"
+          },
+          "open_spans": {
+            "items": {
+              "$ref": "#/$defs/OpenSpan"
+            },
+            "maxItems": 50,
+            "title": "Open Spans",
+            "type": "array"
+          },
+          "review_notes": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 20,
+            "title": "Review Notes",
+            "type": "array"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "updated_at": {
+            "format": "date-time",
+            "title": "Updated At",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "context_id",
+          "updated_at"
+        ],
+        "title": "ProcessingContext",
+        "type": "object"
+      },
+      "ReviewItem": {
+        "additionalProperties": false,
+        "description": "A bounded, auditable item requiring human review.",
+        "properties": {
+          "batch_id": {
+            "minLength": 1,
+            "title": "Batch Id",
+            "type": "string"
+          },
+          "blocking": {
+            "default": true,
+            "title": "Blocking",
+            "type": "boolean"
+          },
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "description": {
+            "minLength": 1,
+            "title": "Description",
+            "type": "string"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "reason_code": {
+            "minLength": 1,
+            "title": "Reason Code",
+            "type": "string"
+          },
+          "record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Record Ids",
+            "type": "array"
+          },
+          "resolved": {
+            "default": false,
+            "title": "Resolved",
+            "type": "boolean"
+          },
+          "review_item_id": {
+            "minLength": 1,
+            "title": "Review Item Id",
+            "type": "string"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "review_item_id",
+          "batch_id",
+          "reason_code",
+          "description",
+          "created_at"
+        ],
+        "title": "ReviewItem",
+        "type": "object"
+      },
+      "ReviewStatus": {
+        "description": "Human-review disposition for extracted knowledge records.",
+        "enum": [
+          "VALIDATED",
+          "REVIEW_REQUIRED"
+        ],
+        "title": "ReviewStatus",
+        "type": "string"
+      },
+      "SourceSpan": {
+        "additionalProperties": false,
+        "description": "Page-local raw evidence; cross-page evidence uses multiple spans.",
+        "properties": {
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "end_char": {
+            "minimum": 0,
+            "title": "End Char",
+            "type": "integer"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "normalized_text": {
+            "title": "Normalized Text",
+            "type": "string"
+          },
+          "page_number": {
+            "minimum": 1,
+            "title": "Page Number",
+            "type": "integer"
+          },
+          "raw_text": {
+            "title": "Raw Text",
+            "type": "string"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "source_type": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/ContentType"
+              }
+            ],
+            "default": "unknown"
+          },
+          "span_id": {
+            "minLength": 1,
+            "title": "Span Id",
+            "type": "string"
+          },
+          "start_char": {
+            "minimum": 0,
+            "title": "Start Char",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "span_id",
+          "page_number",
+          "start_char",
+          "end_char",
+          "raw_text",
+          "normalized_text"
+        ],
+        "title": "SourceSpan",
+        "type": "object"
+      },
+      "TemporalExpression": {
+        "additionalProperties": false,
+        "description": "A literal temporal expression and optional conservative normalization.",
+        "properties": {
+          "calendar": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Calendar"
+          },
+          "confidence": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Confidence",
+            "type": "number"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "normalized_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Normalized Value"
+          },
+          "review_status": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/ReviewStatus"
+              }
+            ],
+            "default": "VALIDATED"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          },
+          "surface_text": {
+            "minLength": 1,
+            "title": "Surface Text",
+            "type": "string"
+          },
+          "temporal_expression_id": {
+            "minLength": 1,
+            "title": "Temporal Expression Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "temporal_expression_id",
+          "surface_text",
+          "confidence"
+        ],
+        "title": "TemporalExpression",
+        "type": "object"
+      },
+      "ValidationIssue": {
+        "additionalProperties": false,
+        "description": "Machine-readable validation failure or warning.",
+        "properties": {
+          "batch_id": {
+            "minLength": 1,
+            "title": "Batch Id",
+            "type": "string"
+          },
+          "blocks_completion": {
+            "default": true,
+            "title": "Blocks Completion",
+            "type": "boolean"
+          },
+          "code": {
+            "minLength": 1,
+            "title": "Code",
+            "type": "string"
+          },
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "details": {
+            "additionalProperties": {
+              "$ref": "#/$defs/JsonValue"
+            },
+            "title": "Details",
+            "type": "object"
+          },
+          "document_id": {
+            "minLength": 1,
+            "title": "Document Id",
+            "type": "string"
+          },
+          "document_version_id": {
+            "minLength": 1,
+            "title": "Document Version Id",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "extractor_name": {
+            "default": "vietchronicle-persistent-batch",
+            "minLength": 1,
+            "title": "Extractor Name",
+            "type": "string"
+          },
+          "extractor_version": {
+            "default": "1.0.0",
+            "minLength": 1,
+            "title": "Extractor Version",
+            "type": "string"
+          },
+          "issue_id": {
+            "minLength": 1,
+            "title": "Issue Id",
+            "type": "string"
+          },
+          "message": {
+            "minLength": 1,
+            "title": "Message",
+            "type": "string"
+          },
+          "schema_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Schema Version"
+          },
+          "severity": {
+            "$ref": "#/$defs/IssueSeverity"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "document_version_id",
+          "source_sha256",
+          "issue_id",
+          "batch_id",
+          "severity",
+          "code",
+          "message",
+          "created_at"
+        ],
+        "title": "ValidationIssue",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "description": "Validated knowledge output staged by a Codex worker for one batch.",
+    "properties": {
+      "batch_context_id": {
+        "minLength": 1,
+        "title": "Batch Context Id",
+        "type": "string"
+      },
+      "batch_id": {
+        "minLength": 1,
+        "title": "Batch Id",
+        "type": "string"
+      },
+      "claim_attempt": {
+        "minimum": 1,
+        "title": "Claim Attempt",
+        "type": "integer"
+      },
+      "claim_token": {
+        "minLength": 1,
+        "title": "Claim Token",
+        "type": "string"
+      },
+      "claim_worker_id": {
+        "minLength": 1,
+        "title": "Claim Worker Id",
+        "type": "string"
+      },
+      "created_at": {
+        "format": "date-time",
+        "title": "Created At",
+        "type": "string"
+      },
+      "document_id": {
+        "minLength": 1,
+        "title": "Document Id",
+        "type": "string"
+      },
+      "document_version_id": {
+        "minLength": 1,
+        "title": "Document Version Id",
+        "type": "string"
+      },
+      "entity_mentions": {
+        "items": {
+          "$ref": "#/$defs/EntityMention"
+        },
+        "title": "Entity Mentions",
+        "type": "array"
+      },
+      "event_mentions": {
+        "items": {
+          "$ref": "#/$defs/EventMention"
+        },
+        "title": "Event Mentions",
+        "type": "array"
+      },
+      "evidence": {
+        "items": {
+          "$ref": "#/$defs/SourceSpan"
+        },
+        "title": "Evidence",
+        "type": "array"
+      },
+      "extractor_name": {
+        "default": "vietchronicle-persistent-batch",
+        "minLength": 1,
+        "title": "Extractor Name",
+        "type": "string"
+      },
+      "extractor_version": {
+        "default": "1.0.0",
+        "minLength": 1,
+        "title": "Extractor Version",
+        "type": "string"
+      },
+      "facts": {
+        "items": {
+          "$ref": "#/$defs/FactUnit"
+        },
+        "title": "Facts",
+        "type": "array"
+      },
+      "hierarchy_state": {
+        "$ref": "#/$defs/HierarchyState"
+      },
+      "input_context_id": {
+        "minLength": 1,
+        "title": "Input Context Id",
+        "type": "string"
+      },
+      "next_context": {
+        "$ref": "#/$defs/ProcessingContext"
+      },
+      "open_spans": {
+        "items": {
+          "$ref": "#/$defs/OpenSpan"
+        },
+        "title": "Open Spans",
+        "type": "array"
+      },
+      "output_id": {
+        "minLength": 1,
+        "title": "Output Id",
+        "type": "string"
+      },
+      "packet_content_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Packet Content Hash",
+        "type": "string"
+      },
+      "resolved_open_span_fact_ids": {
+        "additionalProperties": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "title": "Resolved Open Span Fact Ids",
+        "type": "object"
+      },
+      "resolved_open_span_ids": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Resolved Open Span Ids",
+        "type": "array"
+      },
+      "review_items": {
+        "items": {
+          "$ref": "#/$defs/ReviewItem"
+        },
+        "title": "Review Items",
+        "type": "array"
+      },
+      "review_required": {
+        "default": false,
+        "title": "Review Required",
+        "type": "boolean"
+      },
+      "run_id": {
+        "minLength": 1,
+        "title": "Run Id",
+        "type": "string"
+      },
+      "schema_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Schema Version"
+      },
+      "source_sha256": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Source Sha256",
+        "type": "string"
+      },
+      "target_page_range": {
+        "$ref": "#/$defs/PageRange"
+      },
+      "temporal_expressions": {
+        "items": {
+          "$ref": "#/$defs/TemporalExpression"
+        },
+        "title": "Temporal Expressions",
+        "type": "array"
+      },
+      "validation_issues": {
+        "items": {
+          "$ref": "#/$defs/ValidationIssue"
+        },
+        "title": "Validation Issues",
+        "type": "array"
+      }
+    },
+    "required": [
+      "document_id",
+      "document_version_id",
+      "source_sha256",
+      "run_id",
+      "claim_worker_id",
+      "claim_token",
+      "claim_attempt",
+      "output_id",
+      "batch_id",
+      "packet_content_hash",
+      "batch_context_id",
+      "input_context_id",
+      "target_page_range",
+      "hierarchy_state",
+      "next_context",
+      "created_at"
+    ],
+    "title": "BatchOutput",
+    "type": "object"
+  },
+  "raw_text": "[CONTEXT_BEFORE PAGE 25]\ntất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.\n\n[TARGET PAGE 26]\nĐ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ\n\n[TARGET PAGE 27]\nLĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung\n\n[TARGET PAGE 28]\nhợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n \n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n \n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n \n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám\n\n[TARGET PAGE 29]\nNgoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,\n\n[TARGET PAGE 30]\nđời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết\n\n[CONTEXT_AFTER PAGE 31]\nrất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+  "run_id": "run-00d8dabca43cff5149b2",
+  "schema_version": "1.0",
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "source_spans": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 386,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "page_number": 25,
+      "raw_text": "tất cả bạn đọc, bản dịch Đại Việt sử ký\ntoàn thư dựa trên ván khắc năm 1697\nkèm theo chú giải, sách dẫn và bản\nchụp nguyên văn chữ Hán.\nTôi hy vọng công trình xuất bản\nnày sẽ đáp ứng được yêu cầu nghiên\ncứu của các nhà sử học, các nhà khoa\nhọc thuộc nhiều ngành khoa học xã\nhội trong nước, các nhà Việt Nam học\ntrên thế giới và tất cả những ai muốn\ntìm hiểu nghiên cứu lịch sử Việt Nam.",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-77ae8525b9d763d7ea89",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 766,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "page_number": 26,
+      "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-9858ed146d9b3e5fc63b",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 928,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "page_number": 27,
+      "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-db2eaa6610afa5c76070",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1034,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n\n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n\n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n\n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+      "page_number": 28,
+      "raw_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n \n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n \n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n \n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-c63204cd3d662be88bc2",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 946,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "page_number": 29,
+      "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-b2e7a848aa17bef5e4dd",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1073,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "page_number": 30,
+      "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-45be09e58d3cb61d0453",
+      "start_char": 0
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "end_char": 1063,
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "page_number": 31,
+      "raw_text": "rất nhiều, bọn sống sót đều rạp lạy, tôn gọi đứa trẻ ấy\nlà thiên tướng, liền đến xin hàng cả. Đứa trẻ phi ngựa\n[4a] lên trời mà đi. Vua sai sửa sang chỗ vường nhà\ncủa đứa trẻ để lập đền thờ, tuế thời cúng tế. Về sau,\nLý Thái Tổ phong là Xung Thiên Thần Vương. (Đền\nthờ ở cạnh chùa Kiến Sơ, hương Phù Đổng).\nThời Thành Vương nhà Chu [1063-1026 TCN],\nnước Việt ta lần đầu sang thăm nhà Chu (không rõ\nvào đời Hùng Vương thứ mấy), xưng là Việt Thường\nthị, hiến chim trĩ trắng. Chu Công nói: \"Chính lệnh\nkhông ban đến thì người quân tử không coi người ta\nlà bề tôi của mình\", rồi sai làm xe chỉ nam đưa sứ giả\nvề nước.\nCuối thời Hùng Vương, vua có con gái gọi là Mị\nNương, nhan sắc xinh đẹp. Thục Vương nghe tiếng,\nđến cầu hôn. Vua muốn gả, nhưng Hùng hầu can\nrằng: \"Họ muốn chiếm nước ta, chỉ lấy việc hôn nhân\nlàm cớ mà thôi\". Thục Vương vì chuyện ấy để bụng\noán giận. Vua muốn tìm người xứng đáng để gả, bảo\ncác bề tôi rằng: \"Đứa con gái này là giống tiên, người\nnào có đủ tài đức mới cho làm rể\". Bấy giờ có hai\nngười từ ngoài đến, lạy dưới sân để cầu hôn. Vua lấy",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_type": "unknown",
+      "span_id": "span-c21280cfc7fa1d6d6048",
+      "start_char": 0
+    }
+  ],
+  "target_page_range": {
+    "end_page": 30,
+    "start_page": 26
+  },
+  "target_pages": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "page_id": "page-db143b941b2f9f09ad07",
+      "page_number": 26,
+      "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 766,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét:\nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n\nđến ở Nam Giao\n2\n\nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n\nthì\nBách Việt\n4\n\nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n\n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n\n.\nNhâm Tuất,\nnăm thứ 1\n7\n\n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+          "page_number": 26,
+          "raw_text": "Đ ạ i V i ệ t S ử K ý N g o ạ i K ỷ T o à n T h ư\nQuyển I\n[1a] Triều Liệt Đại Phu, Quốc Tử Giám Tư Nghiệp,\nKiêm Sử Quan Tu Soạn, Thần Ngô Sĩ Liên Biên\nXét: \nThời Hoàng Đế dựng muôn nước, lấy địa giới\nGiao Chỉ về phía Tây Nam, xa ngoài đất Bách Việt.\nVua Nghiêu sai Hy thị\n1\n \nđến ở Nam Giao\n2\n \nđể định đất\nGiao Chỉ ở phương Nam. Vua Vũ chia chín châu\n3\n \nthì\nBách Việt\n4\n \nthuộc phần đất châu Dương, Giao Chỉ\nthuộc về đấy. Từ đời Thành Vương nhà Chu [1063-\n1026 TCN] mới gọi là Việt Thường thị\n5\n \n, tên Việt bắt\nđầu có từ đấy.\nK ỷ H ồ n g B à n g T h ị\nKinh Dương Vương\n[1b] Tên húy là Lộc Tục, con cháu họ Thần\nNông\n6\n \n.\nNhâm Tuất, \nnăm thứ 1\n7\n \n. Xưa cháu ba đời của\nViêm Đế họ Thần Nông là Đế Minh sinh ra Đế Nghi,\nsau Đế Minh nhân đi tuần phương Nam, đến Ngũ",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-9858ed146d9b3e5fc63b",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "page_id": "page-d1ab93d5327bb3bcef74",
+      "page_number": 27,
+      "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 928,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Lĩnh\n8\n\nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n\nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "page_number": 27,
+          "raw_text": "Lĩnh\n8\n \nlấy con gái Vụ Tiên, sinh ra vua [Kinh Dương\nVương]. Vua là bậc thánh trí thông minh, Đế Minh rất\nyêu quý, muốn cho nối ngôi. Vua cố nhường cho anh,\nkhông dám vâng mệnh. Đế Minh mới lập Đế Nghi là\ncon nối ngôi, cai quản phương Bắc, phong cho vua\nlàm Kinh Dương Vương, cai quản phương Nam, gọi là\nnước Xích Quỷ.\nVua lấy con gái Động Đình Quân tên là Thần\nLong\n9\n \nsinh ra Lạc Long Quân (Xét: Đường kỷ chép:\nthời Kinh Dương có người đàn bà chăn dê, tự xưng là\ncon gái út của Động Đình Quân, lấy con thứ của\nKinh Xuyên, bị bỏ, viết thư nhờ Liễu Nghị tâu với\nĐộng Đình Quân. Thế thì Kinh Xuyên và Động Đình\nđời đời làm thông gia với nhau đã từ lâu rồi).\nLạc Long Quân\n[2a] Tên húy là Sùng Lãm, con của Kinh Dương\nVương.\nVua lấy con gái của Đế Lai là Âu Cơ, sinh ra trăm\ncon trai (tục truyền sinh trăm trứng), là tổ của Bách\nViệt. Một hôm, vua bảo Âu Cơ rằng: \"Ta là giống\nrồng, nàng là giống tiên, thủy hỏa khắc nhau, chung",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-db2eaa6610afa5c76070",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n\n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n\n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n\n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+      "page_id": "page-33ab4e657088ea519d41",
+      "page_number": 28,
+      "raw_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n \n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n \n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n \n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 1034,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n\n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n\n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n\n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+          "page_number": 28,
+          "raw_text": "hợp thật khó\". Bèn từ biệt nhau, chia 50 con theo mẹ\nvề núi, 50 con theo cha về ở miền Nam (có bản chép\nlà về Nam Hải), phong cho con trưởng làm Hùng\nVương, nối ngôi vua.\nSử thần Ngô Sĩ Liên nói: Khi trời đất mới mở\nmang, có thứ do khí hóa ra, đó là Bàn Cổ thị. Có khí\nhóa ra rồi sau có hình hóa, không thứ gì ngoài hai khí\nâm dương cả. Kinh Dịch nói: \"Trời đất nung ủ, vạn\nvật thuần hóa, đực cái hợp tinh, vạn vật hóa sinh\"\n10\n \n.\nCho nên có vợ chồng rồi sau mới có cha con, có cha\ncon rồi sau mới có vua tôi. [2b] Nhưng thánh hiền\nsinh ra, tất có khác thường, đó là do mệnh trời. Nuốt\ntrứng chim huyền điểu mà sinh ra nhà Thương\n11\n \n,\ngiẫm vết chân người khổng lồ mà dấy nhà Chu\n12\n \n,\nđều là ghi sự thực như thế. Con cháu Thần Nông thị\nlà Đế Minh lấy con gái Vụ Tiên mà sinh Kinh Dương\nVương, tức là thủy tổ của Bách Việt. Vương lấy con\ngái Thần Long sinh ra Lạc Long Quân, Lạc Long\nQuân lấy con gái Đế Lai mà có phúc lành sinh trăm\ncon trai. Đó chẳng phải là cái đã gây nên cơ nghiệp\ncủa nước Việt ta hay sao? Xét sách Thông Giám",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-c63204cd3d662be88bc2",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "page_id": "page-aa86d58826233d40d5a7",
+      "page_number": 29,
+      "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 946,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Ngoại kỷ (4)\n13\n\nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n\n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n\n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n\n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n\n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "page_number": 29,
+          "raw_text": "Ngoại kỷ (4)\n13\n \nnói: Đế Lai là con Đế Nghi; cứ theo sự\nghi chép ấy thì Kinh Dương Vương là em ruột Đế\nNghi, thế mà kết hôn với nhau, có lẽ vì đời ấy còn\nhoang sơ, lễ nhạc chưa đặt mà như thế chăng?\nHùng Vương\n[3a] Con Lạc Long Quân (không rõ tên húy)\n14\n \n,\nđóng đô ở Phong Châu (nay là huyện Bạch Hạc)\n15\n \n.\nHùng Vương lên ngôi, đặt quốc hiệu là Văn Lang\n(nước này đông giáp biển Nam Hải, tây đến Ba Thục,\nbắc đến hồ Động Đình, nam giáp nước Hồ Tôn, tức\nnước Chiêm Thành, nay là Quảng Nam), chia nước\nlàm 15 bộ là: Giao Chỉ, Chu Diên, Vũ Ninh, Phúc Lộc,\nViệt Thường, Ninh Hải, Dương Tuyền, Lục Hải, Vũ\nĐịnh, Hoài Hoan, Cửu Chân, Bình Văn, Tân Hưng,\nCửu Đức; đều là đất thần thuộc của Hùng\nVương; còn bộ gọi là Văn Lang là nơi vua đóng\nđô\n16\n \n. Đặt tướng văn gọi là Lạc Hầu, tướng võ gọi là\nLạc Tướng (chữ Lạc Tướng, sau chép sai là Hùng\nTướng\n17\n \n). Con trai vua gọi là Quan Lang, con gái\nvua gọi là Mị Nương. Quan coi việc gọi là Bồ Chính,",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-b2e7a848aa17bef5e4dd",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "page_id": "page-45ccc2faf8234992953c",
+      "page_number": 30,
+      "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "source_spans": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 1073,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n\n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+          "page_number": 30,
+          "raw_text": "đời đời cha truyền con nối, gọi là phụ đạo. Vua các\nđời đều gọi là Hùng Vương. Bấy giờ dân ở rừng núi\nthấy ở sông ngòi khe suối đều có tôm cá, nên rủ nhau\nđi bắt cá để ăn, thường bị thuồng luồng làm hại, [3b]\nđến thưa với vua. Vua nói: \"Người man ở núi khác với\ncác loài thủy tộc; các thủy tộc ấy ưa cùng loài mà\nghét khác loài, cho nên mới bị chúng làm hại. Rồi vua\nbảo mọi người lấy mực vẽ hình thủy quái ở mình. Từ\nđấy thuồng luồng trông thấy không cắn hại nữa. Tục\nvẽ mình của người Bách Việt có lẽ bắt đầu từ đấy.\nĐời Hùng Vương thứ 6, ở hương Phù Đổng, bộ\nVũ Ninh có người nhà giàu, sinh một con trai, đến\nnăm hơn ba tuổi ăn uống béo lớn nhưng không biết\nnói cười. Gặp lúc trong nước có tin nguy cấp, vua sai\nngười đi tìm người có thể đánh lui được giặc. Ngày\nhôm ấy, đứa trẻ bỗng nói được, bảo mẹ ra mời thiên\nsứ vào, nói: \"Xin cho một thanh gươm, một con ngựa,\nvua không phải lo gì\". Vua ban cho gươm và ngựa,\nđứa trẻ liền phi ngựa vung gươm tiến lên trước, quan\nquân theo sau, đánh tan quân giặc ở chân núi Vũ\nNinh\n18\n \n. Quân giặc tự quay giáo đánh lẫn nhau, chết",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "unknown",
+          "span_id": "span-45be09e58d3cb61d0453",
+          "start_char": 0
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "context_pages_are_non_owning"
+  ]
+}
