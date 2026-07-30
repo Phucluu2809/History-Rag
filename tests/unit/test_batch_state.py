@@ -140,10 +140,11 @@ def test_checkpoint_provenance_mismatch_rolls_back_completion(
         worker_id=WORKER_ID,
         claim_token=prepared.claim_token,
     )
-    prepared.state.transition_batch(
+    prepared.state.mark_validated(
         run_id,
         batch_id,
-        BatchStatus.VALIDATED,
+        prepared.packet,
+        output,
         worker_id=WORKER_ID,
         claim_token=prepared.claim_token,
     )

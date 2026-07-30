@@ -159,10 +159,11 @@ def test_state_derives_published_artifact_metadata_from_files(tmp_path: Path) ->
         worker_id=WORKER_ID,
         claim_token=prepared.claim_token,
     )
-    prepared.state.transition_batch(
+    prepared.state.mark_validated(
         run_id,
         batch_id,
-        BatchStatus.VALIDATED,
+        prepared.packet,
+        output,
         worker_id=WORKER_ID,
         claim_token=prepared.claim_token,
     )
@@ -195,24 +196,23 @@ def test_state_derives_published_artifact_metadata_from_files(tmp_path: Path) ->
     assert completed["output_sha256"] == sha256_file(output_path)
 
 
-def test_generic_transition_cannot_mark_validated_batch_completed(tmp_path: Path) -> None:
-    """Only the artifact-verifying commit API may perform VALIDATED -> COMPLETED."""
+def test_generic_transition_cannot_fabricate_validated_status(tmp_path: Path) -> None:
+    """Only the cross-validating state API may enter VALIDATED."""
 
     prepared = prepare_workflow(initialize_fake_workflow(tmp_path))
-    for status in (BatchStatus.EXTRACTED, BatchStatus.VALIDATED):
-        prepared.state.transition_batch(
-            prepared.metadata.run_id,
-            prepared.packet.batch_id,
-            status,
-            worker_id=WORKER_ID,
-            claim_token=prepared.claim_token,
-        )
+    prepared.state.transition_batch(
+        prepared.metadata.run_id,
+        prepared.packet.batch_id,
+        BatchStatus.EXTRACTED,
+        worker_id=WORKER_ID,
+        claim_token=prepared.claim_token,
+    )
 
-    with pytest.raises(InvalidTransitionError, match="invalid transition"):
+    with pytest.raises(InvalidTransitionError, match="requires mark_validated"):
         prepared.state.transition_batch(
             prepared.metadata.run_id,
             prepared.packet.batch_id,
-            BatchStatus.COMPLETED,
+            BatchStatus.VALIDATED,
             worker_id=WORKER_ID,
             claim_token=prepared.claim_token,
         )
@@ -841,14 +841,21 @@ def test_retry_replaces_orphan_output_and_new_packet_registration(
 
     prepared = prepare_workflow(initialize_fake_workflow(tmp_path))
     first_output = make_output(prepared.packet)
-    for status in (BatchStatus.EXTRACTED, BatchStatus.VALIDATED):
-        prepared.state.transition_batch(
-            prepared.metadata.run_id,
-            prepared.packet.batch_id,
-            status,
-            worker_id=WORKER_ID,
-            claim_token=prepared.claim_token,
-        )
+    prepared.state.transition_batch(
+        prepared.metadata.run_id,
+        prepared.packet.batch_id,
+        BatchStatus.EXTRACTED,
+        worker_id=WORKER_ID,
+        claim_token=prepared.claim_token,
+    )
+    prepared.state.mark_validated(
+        prepared.metadata.run_id,
+        prepared.packet.batch_id,
+        prepared.packet,
+        first_output,
+        worker_id=WORKER_ID,
+        claim_token=prepared.claim_token,
+    )
     atomic_write_model(prepared.paths.output_path(26, 30), first_output)
     finalize_context_projection(prepared.paths, first_output)
     old_packet_hash = prepared.state.get_batch(

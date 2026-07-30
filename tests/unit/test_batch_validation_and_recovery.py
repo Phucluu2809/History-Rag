@@ -217,10 +217,11 @@ def test_resume_after_crash_between_atomic_write_and_sqlite_commit(
         worker_id=WORKER_ID,
         claim_token=prepared.claim_token,
     )
-    prepared.state.transition_batch(
+    prepared.state.mark_validated(
         run_id,
         batch_id,
-        BatchStatus.VALIDATED,
+        prepared.packet,
+        output,
         worker_id=WORKER_ID,
         claim_token=prepared.claim_token,
     )

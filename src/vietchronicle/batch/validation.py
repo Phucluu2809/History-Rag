@@ -33,6 +33,7 @@ from vietchronicle.batch.models import (
 )
 from vietchronicle.batch.paths import WorkflowPaths
 from vietchronicle.batch.preparation import normalize_text
+from vietchronicle.batch.review import render_manual_review_queue
 from vietchronicle.batch.state import BatchStatus, PipelineState, ProvenanceMismatchError
 
 
@@ -70,7 +71,7 @@ def validate_completed_batch_artifacts(
     if not batch["packet_path"] or not batch["packet_sha256"]:
         raise ProvenanceMismatchError("completed batch lacks registered packet artifact")
     packet_path = Path(batch["packet_path"])
-    expected_packet_path = paths.packet_path(batch["start_page"], batch["end_page"])
+    expected_packet_path = state.expected_packet_path(run_id, batch_id)
     if packet_path.resolve() != expected_packet_path.resolve():
         raise ProvenanceMismatchError("completed packet path is not deterministic")
     if not packet_path.is_file() or sha256_file(packet_path) != batch["packet_sha256"]:
@@ -79,7 +80,7 @@ def validate_completed_batch_artifacts(
     if not batch["output_path"] or not batch["output_sha256"]:
         raise ProvenanceMismatchError("completed batch lacks registered output artifact")
     output_path = Path(batch["output_path"])
-    expected_output_path = paths.output_path(batch["start_page"], batch["end_page"])
+    expected_output_path = state.expected_output_path(run_id, batch_id)
     if output_path.resolve() != expected_output_path.resolve():
         raise ProvenanceMismatchError("completed output path is not deterministic")
     if not output_path.is_file():
@@ -409,6 +410,10 @@ def validate_output_against_packet(
                 raise ValueError("new OpenSpan must begin in target pages")
             if not target_start <= open_span.last_seen_page <= target_end:
                 raise ValueError("new OpenSpan evidence must stop in target pages")
+            if open_span.continuation_expected_page <= target_end:
+                raise ValueError(
+                    "new OpenSpan must continue beyond the current target range"
+                )
         else:
             prior = next(
                 span
@@ -504,14 +509,8 @@ def validate_and_commit(
     packet = load_model(packet_path, BatchPacket)
     if sha256_file(packet_path) != batch["packet_sha256"]:
         raise ProvenanceMismatchError("registered packet file hash mismatch")
-    temporary_path = paths.temporary_output_path(
-        packet.target_page_range.start_page,
-        packet.target_page_range.end_page,
-    )
-    final_path = paths.output_path(
-        packet.target_page_range.start_page,
-        packet.target_page_range.end_page,
-    )
+    temporary_path = state.expected_temporary_output_path(run_id, batch_id)
+    final_path = state.expected_output_path(run_id, batch_id)
     candidate_path = temporary_path
     if not candidate_path.exists() and status == BatchStatus.VALIDATED and final_path.exists():
         candidate_path = final_path
@@ -535,6 +534,7 @@ def validate_and_commit(
             paths.validation_issues,
             [issue.model_dump(mode="json")],
             "issue_id",
+            keep_existing_on_id_conflict=True,
         )
         raise OutputValidationError(str(exc), issue) from exc
 
@@ -565,6 +565,7 @@ def validate_and_commit(
             paths.validation_issues,
             [issue.model_dump(mode="json")],
             "issue_id",
+            keep_existing_on_id_conflict=True,
         )
         raise OutputValidationError(str(exc), issue) from exc
 
@@ -577,7 +578,7 @@ def validate_and_commit(
             worker_id=worker_id,
             claim_token=claim_token,
         )
-        _persist_output_review_views(paths, output)
+        _persist_output_review_views(paths, state, run_id, output)
         return CommitResult(
             batch_id=batch_id,
             status=BatchStatus.REVIEW_REQUIRED,
@@ -587,13 +588,13 @@ def validate_and_commit(
         )
 
     if status == BatchStatus.EXTRACTED:
-        state.transition_batch(
+        state.mark_validated(
             run_id,
             batch_id,
-            BatchStatus.VALIDATED,
+            packet,
+            output,
             worker_id=worker_id,
             claim_token=claim_token,
-            note="evidence, ownership, identity, and OpenSpan validation passed",
         )
         status = BatchStatus.VALIDATED
 
@@ -639,9 +640,10 @@ def validate_and_commit(
             paths.validation_issues,
             [issue.model_dump(mode="json")],
             "issue_id",
+            keep_existing_on_id_conflict=True,
         )
         raise OutputValidationError(str(exc), issue) from exc
-    _persist_output_review_views(paths, output)
+    _persist_output_review_views(paths, state, run_id, output)
     return CommitResult(
         batch_id=batch_id,
         status=BatchStatus.COMPLETED,
@@ -826,7 +828,12 @@ def _all_deterministic_record_ids(output: BatchOutput) -> list[str]:
     ]
 
 
-def _persist_output_review_views(paths: WorkflowPaths, output: BatchOutput) -> None:
+def _persist_output_review_views(
+    paths: WorkflowPaths,
+    state: PipelineState,
+    run_id: str,
+    output: BatchOutput,
+) -> None:
     """Render idempotent JSONL views of issues and manual-review items."""
 
     if output.validation_issues:
@@ -834,10 +841,6 @@ def _persist_output_review_views(paths: WorkflowPaths, output: BatchOutput) -> N
             paths.validation_issues,
             [issue.model_dump(mode="json") for issue in output.validation_issues],
             "issue_id",
+            keep_existing_on_id_conflict=True,
         )
-    if output.review_items:
-        append_jsonl_idempotent(
-            paths.manual_review_queue,
-            [item.model_dump(mode="json") for item in output.review_items],
-            "review_item_id",
-        )
+    render_manual_review_queue(paths, state, run_id=run_id)

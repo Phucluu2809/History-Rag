@@ -127,8 +127,22 @@ def finalize_staged_json(
     return model, temporary_hash, True
 
 
-def append_jsonl_idempotent(path: Path, records: list[dict[str, JsonValue]], id_key: str) -> None:
-    """Append unique JSONL records by deterministic ID using atomic rewrite."""
+def append_jsonl_idempotent(
+    path: Path,
+    records: list[dict[str, JsonValue]],
+    id_key: str,
+    *,
+    keep_existing_on_id_conflict: bool = False,
+) -> None:
+    """Append unique JSONL records by deterministic ID using atomic rewrite.
+
+    Strict payload equality remains the default. Generated diagnostic views may
+    opt into first-record retention because SQLite is authoritative and a retry
+    can reproduce the same semantic issue ID with a different observation time
+    or claim-bound packet hash. In that mode the existing JSONL projection is
+    retained instead of turning an otherwise retryable failure into an artifact
+    collision.
+    """
 
     existing: list[dict[str, JsonValue]] = []
     known_ids: set[JsonValue] = set()
@@ -154,7 +168,7 @@ def append_jsonl_idempotent(path: Path, records: list[dict[str, JsonValue]], id_
             known_ids.add(record_id)
         else:
             existing_record = next(item for item in existing if item[id_key] == record_id)
-            if existing_record != record:
+            if existing_record != record and not keep_existing_on_id_conflict:
                 raise ArtifactCollisionError(
                     f"JSONL ID collision for {record_id} in {path}"
                 )

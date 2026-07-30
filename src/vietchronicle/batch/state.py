@@ -23,8 +23,9 @@ from vietchronicle.batch.models import (
     ReviewItem,
     ValidationIssue,
 )
+from vietchronicle.batch.paths import WorkflowPaths
 
-SQLITE_SCHEMA_VERSION = "1.3"
+SQLITE_SCHEMA_VERSION = "1.4"
 
 
 class BatchStatus(StrEnum):
@@ -60,7 +61,6 @@ ALLOWED_TRANSITIONS: dict[BatchStatus, frozenset[BatchStatus]] = {
     ),
     BatchStatus.EXTRACTED: frozenset(
         {
-            BatchStatus.VALIDATED,
             BatchStatus.REVIEW_REQUIRED,
             BatchStatus.FAILED_RETRYABLE,
             BatchStatus.FAILED_TERMINAL,
@@ -194,8 +194,8 @@ class PipelineState:
             updated_at TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS pages (
-            page_id TEXT PRIMARY KEY,
             run_id TEXT NOT NULL REFERENCES runs(run_id),
+            page_id TEXT NOT NULL,
             document_id TEXT NOT NULL,
             document_version_id TEXT NOT NULL,
             source_sha256 TEXT NOT NULL,
@@ -206,6 +206,7 @@ class PipelineState:
             artifact_path TEXT NOT NULL,
             warnings_json TEXT NOT NULL,
             created_at TEXT NOT NULL,
+            PRIMARY KEY (run_id, page_id),
             UNIQUE (run_id, page_number)
         );
         CREATE TABLE IF NOT EXISTS batches (
@@ -394,6 +395,7 @@ class PipelineState:
         connection = self.connect()
         try:
             connection.executescript(schema)
+            self._migrate_pages_primary_key(connection)
             artifact_columns = {
                 row["name"]
                 for row in connection.execute("PRAGMA table_info(artifacts)").fetchall()
@@ -454,6 +456,75 @@ class PipelineState:
             )
         finally:
             connection.close()
+
+    @staticmethod
+    def _migrate_pages_primary_key(connection: sqlite3.Connection) -> None:
+        """Migrate the legacy global page ID key to a run-scoped primary key.
+
+        Page IDs intentionally identify document-version/page content, so two
+        independent runs over the same source share them. Schema 1.3 made that
+        identifier globally unique and consequently prevented the second run
+        from registering any overlapping page. Rebuild the table transactionally
+        and copy every legacy row unchanged.
+        """
+
+        page_columns = connection.execute("PRAGMA table_info(pages)").fetchall()
+        primary_key = {
+            str(row["name"]): int(row["pk"])
+            for row in page_columns
+            if int(row["pk"]) > 0
+        }
+        if primary_key == {"run_id": 1, "page_id": 2}:
+            return
+        if primary_key != {"page_id": 1}:
+            raise StateError(
+                "unsupported pages primary-key layout during schema migration"
+            )
+
+        try:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute(
+                """
+                CREATE TABLE pages_schema_v14 (
+                    run_id TEXT NOT NULL REFERENCES runs(run_id),
+                    page_id TEXT NOT NULL,
+                    document_id TEXT NOT NULL,
+                    document_version_id TEXT NOT NULL,
+                    source_sha256 TEXT NOT NULL,
+                    page_number INTEGER NOT NULL CHECK (page_number >= 1),
+                    raw_text_sha256 TEXT NOT NULL,
+                    normalized_text_sha256 TEXT NOT NULL,
+                    char_count INTEGER NOT NULL CHECK (char_count >= 0),
+                    artifact_path TEXT NOT NULL,
+                    warnings_json TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (run_id, page_id),
+                    UNIQUE (run_id, page_number)
+                )
+                """
+            )
+            connection.execute(
+                """
+                INSERT INTO pages_schema_v14(
+                    run_id, page_id, document_id, document_version_id,
+                    source_sha256, page_number, raw_text_sha256,
+                    normalized_text_sha256, char_count, artifact_path,
+                    warnings_json, created_at
+                )
+                SELECT
+                    run_id, page_id, document_id, document_version_id,
+                    source_sha256, page_number, raw_text_sha256,
+                    normalized_text_sha256, char_count, artifact_path,
+                    warnings_json, created_at
+                FROM pages
+                """
+            )
+            connection.execute("DROP TABLE pages")
+            connection.execute("ALTER TABLE pages_schema_v14 RENAME TO pages")
+            connection.commit()
+        except Exception:
+            connection.rollback()
+            raise
 
     def register_document(
         self,
@@ -658,6 +729,15 @@ class PipelineState:
         with self.transaction(immediate=True) as connection:
             run = self._require_run(connection, run_id)
             self._assert_provenance_row(run, page)
+            expected_artifact_path = self._expected_page_path(
+                run_id,
+                page.page_number,
+                connection=connection,
+            )
+            if artifact_path.resolve() != expected_artifact_path:
+                raise ProvenanceMismatchError(
+                    "page artifact path differs from deterministic workflow path"
+                )
             existing = connection.execute(
                 "SELECT * FROM pages WHERE run_id = ? AND page_number = ?",
                 (run_id, page.page_number),
@@ -691,7 +771,7 @@ class PipelineState:
                     raw_hash,
                     normalized_hash,
                     len(page.raw_text),
-                    str(artifact_path),
+                    str(expected_artifact_path),
                     json.dumps(page.warnings, ensure_ascii=False, sort_keys=True),
                     utc_now_iso(),
                 ),
@@ -781,7 +861,17 @@ class PipelineState:
         packet_path: Path | None = None,
         packet_sha256: str | None = None,
     ) -> None:
-        """Perform one validated state transition in an immediate transaction."""
+        """Perform one ordinary state transition in an immediate transaction.
+
+        ``VALIDATED`` is deliberately excluded from this generic API. Callers
+        must use :meth:`mark_validated`, which reruns the cross-artifact
+        validator before persisting that status.
+        """
+
+        if target_status == BatchStatus.VALIDATED:
+            raise InvalidTransitionError(
+                "VALIDATED requires mark_validated with a packet and output"
+            )
 
         with self.transaction(immediate=True) as connection:
             batch = self._require_batch(connection, run_id, batch_id)
@@ -801,7 +891,9 @@ class PipelineState:
                 raise ValueError("packet_path and packet_sha256 must be supplied together")
             packet_byte_size: int | None = None
             if packet_path is not None and packet_sha256 is not None:
-                expected_packet_path = self._expected_packet_path(batch)
+                expected_packet_path = self._expected_packet_path(
+                    batch, connection=connection
+                )
                 if packet_path.resolve() != expected_packet_path:
                     raise ProvenanceMismatchError(
                         "packet path differs from deterministic workflow path"
@@ -851,6 +943,90 @@ class PipelineState:
                 target_status,
                 worker_id,
                 note,
+            )
+
+    def mark_validated(
+        self,
+        run_id: str,
+        batch_id: str,
+        packet: BatchPacket,
+        output: BatchOutput,
+        *,
+        worker_id: str,
+        claim_token: str,
+    ) -> None:
+        """Cross-validate a claim-bound output and persist ``VALIDATED``.
+
+        The local import avoids an import cycle while keeping the only public
+        path into ``VALIDATED`` coupled to the complete packet/output validator.
+        The packet file is then rechecked under the state transaction so the
+        validated in-memory packet cannot be substituted between those steps.
+        """
+
+        from vietchronicle.batch.validation import validate_output_against_packet
+
+        validate_output_against_packet(packet, output, state=self, run_id=run_id)
+        if output.review_required:
+            raise InvalidTransitionError(
+                "review-required output cannot transition to VALIDATED"
+            )
+        with self.transaction(immediate=True) as connection:
+            run = self._require_run(connection, run_id)
+            self._assert_provenance_row(run, packet)
+            self._assert_provenance_row(run, output)
+            batch = self._require_batch(connection, run_id, batch_id)
+            current = BatchStatus(batch["status"])
+            if current != BatchStatus.EXTRACTED:
+                raise InvalidTransitionError(
+                    f"VALIDATED requires EXTRACTED, found {current}"
+                )
+            self._assert_claim(batch, worker_id, claim_token)
+            if (
+                packet.batch_id != batch_id
+                or output.batch_id != batch_id
+                or packet.run_id != run_id
+                or output.run_id != run_id
+                or packet.claim_worker_id != worker_id
+                or output.claim_worker_id != worker_id
+                or packet.claim_token != claim_token
+                or output.claim_token != claim_token
+                or packet.claim_attempt != batch["attempt_count"]
+                or output.claim_attempt != batch["attempt_count"]
+            ):
+                raise ProvenanceMismatchError(
+                    "validated packet/output differs from authoritative claim"
+                )
+            if not batch["packet_path"] or not batch["packet_sha256"]:
+                raise ProvenanceMismatchError("batch lacks a registered packet")
+            packet_path = self._expected_packet_path(batch, connection=connection)
+            if Path(batch["packet_path"]).resolve() != packet_path:
+                raise ProvenanceMismatchError(
+                    "registered packet path differs from deterministic workflow path"
+                )
+            if not packet_path.is_file():
+                raise StateError(f"registered batch packet is missing: {packet_path}")
+            if sha256_file(packet_path) != batch["packet_sha256"]:
+                raise ProvenanceMismatchError("registered batch packet hash mismatch")
+            if load_model(packet_path, BatchPacket) != packet:
+                raise ProvenanceMismatchError(
+                    "validated packet differs from registered packet artifact"
+                )
+            now = utc_now_iso()
+            connection.execute(
+                """
+                UPDATE batches SET status = 'VALIDATED', updated_at = ?
+                WHERE run_id = ? AND batch_id = ? AND status = 'EXTRACTED'
+                """,
+                (now, run_id, batch_id),
+            )
+            self._insert_transition(
+                connection,
+                run_id,
+                batch_id,
+                BatchStatus.EXTRACTED,
+                BatchStatus.VALIDATED,
+                worker_id,
+                "evidence, ownership, identity, and OpenSpan validation passed",
             )
 
     def mark_failed(
@@ -1170,7 +1346,7 @@ class PipelineState:
             run = self._require_run(connection, run_id)
             self._assert_provenance_row(run, output)
             batch = self._require_batch(connection, run_id, output.batch_id)
-            output_path = self._expected_output_path(batch)
+            output_path = self._expected_output_path(batch, connection=connection)
             context_path = self._expected_context_path()
             if not output_path.is_file():
                 raise StateError(f"published output artifact is missing: {output_path}")
@@ -1211,7 +1387,7 @@ class PipelineState:
                 )
             if not batch["packet_path"] or not batch["packet_sha256"]:
                 raise ProvenanceMismatchError("validated batch lacks registered packet")
-            packet_path = self._expected_packet_path(batch)
+            packet_path = self._expected_packet_path(batch, connection=connection)
             if Path(batch["packet_path"]).resolve() != packet_path:
                 raise ProvenanceMismatchError(
                     "registered packet path differs from deterministic workflow path"
@@ -1232,6 +1408,13 @@ class PipelineState:
                 raise ProvenanceMismatchError(
                     "output does not bind to the registered packet and claim"
                 )
+            # Completion is a trust boundary of its own. Do not rely only on a
+            # prior status transition: rerun the complete packet/output validator
+            # so a forged or legacy VALIDATED row cannot bypass ownership,
+            # evidence, deterministic-ID, or OpenSpan checks.
+            from vietchronicle.batch.validation import validate_output_against_packet
+
+            validate_output_against_packet(packet, output, state=self, run_id=run_id)
             unresolved_reviews = connection.execute(
                 """
                 SELECT COUNT(*) FROM review_items
@@ -1368,6 +1551,18 @@ class PipelineState:
                 self._insert_validation_issue(connection, run_id, issue)
             for item in output.review_items:
                 self._insert_review_item(connection, run_id, item)
+            unresolved_reviews = connection.execute(
+                """
+                SELECT COUNT(*) FROM review_items
+                WHERE run_id = ? AND batch_id = ?
+                  AND blocking = 1 AND resolved = 0
+                """,
+                (run_id, output.batch_id),
+            ).fetchone()[0]
+            if unresolved_reviews:
+                raise InvalidTransitionError(
+                    "unresolved blocking review items prevent completion"
+                )
             self._insert_generated_records(connection, run_id, output, now)
 
             checkpoint = connection.execute(
@@ -1531,27 +1726,205 @@ class PipelineState:
             raise StateError("database path is outside the expected data/state layout")
         return data_directory.parent
 
-    def _expected_packet_path(self, batch: sqlite3.Row) -> Path:
-        """Derive the only accepted packet location for a batch."""
+    def expected_packet_path(self, run_id: str, batch_id: str) -> Path:
+        """Select the deterministic packet path without changing state."""
 
-        return (
-            self._repository_root()
-            / "data"
-            / "interim"
-            / "batches"
-            / f"batch_{batch['start_page']:04d}_{batch['end_page']:04d}.json"
+        with self.read_connection() as connection:
+            batch = self._require_batch(connection, run_id, batch_id)
+            return self._expected_packet_path(batch, connection=connection)
+
+    def expected_output_path(self, run_id: str, batch_id: str) -> Path:
+        """Select the deterministic finalized-output path without changing state."""
+
+        with self.read_connection() as connection:
+            batch = self._require_batch(connection, run_id, batch_id)
+            return self._expected_output_path(batch, connection=connection)
+
+    def expected_temporary_output_path(self, run_id: str, batch_id: str) -> Path:
+        """Select the staged path paired with a batch's finalized-output path."""
+
+        output_path = self.expected_output_path(run_id, batch_id)
+        return output_path.with_name(f"{output_path.stem}.tmp.json")
+
+    def expected_page_path(self, run_id: str, page_number: int) -> Path:
+        """Select the legacy or run-scoped deterministic page artifact path."""
+
+        with self.read_connection() as connection:
+            self._require_run(connection, run_id)
+            return self._expected_page_path(
+                run_id,
+                page_number,
+                connection=connection,
+            )
+
+    def preview_packet_path(
+        self,
+        run_id: str,
+        start_page: int,
+        end_page: int,
+    ) -> Path:
+        """Preview packet namespace for an unregistered dry-run batch."""
+
+        paths = self._workflow_paths()
+        legacy = paths.packet_path(start_page, end_page).resolve()
+        scoped = paths.packet_path(start_page, end_page, run_id=run_id).resolve()
+        with self.read_connection() as connection:
+            owner = connection.execute(
+                """
+                SELECT run_id FROM batches
+                WHERE packet_path = ? AND run_id <> ?
+                LIMIT 1
+                """,
+                (str(legacy), run_id),
+            ).fetchone()
+        return scoped if owner is not None else legacy
+
+    def preview_output_path(
+        self,
+        run_id: str,
+        start_page: int,
+        end_page: int,
+    ) -> Path:
+        """Preview output namespace paired with an unregistered dry-run packet."""
+
+        paths = self._workflow_paths()
+        packet_path = self.preview_packet_path(run_id, start_page, end_page)
+        scoped_packet = paths.packet_path(
+            start_page, end_page, run_id=run_id
+        ).resolve()
+        return paths.output_path(
+            start_page,
+            end_page,
+            run_id=run_id if packet_path == scoped_packet else None,
         ).resolve()
 
-    def _expected_output_path(self, batch: sqlite3.Row) -> Path:
-        """Derive the only accepted official output location for a batch."""
+    def _workflow_paths(self) -> WorkflowPaths:
+        """Return path helpers rooted at the repository containing this state DB."""
 
-        return (
-            self._repository_root()
-            / "data"
-            / "knowledge"
-            / "batches"
-            / f"batch_{batch['start_page']:04d}_{batch['end_page']:04d}.json"
+        return WorkflowPaths(self._repository_root())
+
+    def _expected_packet_path(
+        self,
+        batch: sqlite3.Row,
+        *,
+        connection: sqlite3.Connection,
+    ) -> Path:
+        """Select a legacy first-owner path or this run's scoped packet path."""
+
+        paths = self._workflow_paths()
+        run_id = str(batch["run_id"])
+        legacy = paths.packet_path(
+            int(batch["start_page"]), int(batch["end_page"])
         ).resolve()
+        scoped = paths.packet_path(
+            int(batch["start_page"]),
+            int(batch["end_page"]),
+            run_id=run_id,
+        ).resolve()
+        registered = batch["packet_path"]
+        if registered:
+            selected = Path(str(registered)).resolve()
+            if selected not in {legacy, scoped}:
+                raise ProvenanceMismatchError(
+                    "registered packet path is neither legacy nor run-scoped"
+                )
+            return selected
+        owner = connection.execute(
+            """
+            SELECT run_id FROM batches
+            WHERE packet_path = ? AND run_id <> ?
+            LIMIT 1
+            """,
+            (str(legacy), run_id),
+        ).fetchone()
+        return scoped if owner is not None else legacy
+
+    def _expected_output_path(
+        self,
+        batch: sqlite3.Row,
+        *,
+        connection: sqlite3.Connection,
+    ) -> Path:
+        """Select output namespace consistently with the batch packet owner."""
+
+        paths = self._workflow_paths()
+        run_id = str(batch["run_id"])
+        legacy = paths.output_path(
+            int(batch["start_page"]), int(batch["end_page"])
+        ).resolve()
+        scoped = paths.output_path(
+            int(batch["start_page"]),
+            int(batch["end_page"]),
+            run_id=run_id,
+        ).resolve()
+        registered = batch["output_path"]
+        if registered:
+            selected = Path(str(registered)).resolve()
+            if selected not in {legacy, scoped}:
+                raise ProvenanceMismatchError(
+                    "registered output path is neither legacy nor run-scoped"
+                )
+            return selected
+
+        packet_path = batch["packet_path"]
+        if packet_path:
+            expected_scoped_packet = paths.packet_path(
+                int(batch["start_page"]),
+                int(batch["end_page"]),
+                run_id=run_id,
+            ).resolve()
+            if Path(str(packet_path)).resolve() == expected_scoped_packet:
+                return scoped
+            return legacy
+
+        owner = connection.execute(
+            """
+            SELECT run_id FROM batches
+            WHERE output_path = ? AND run_id <> ?
+            UNION ALL
+            SELECT run_id FROM artifacts
+            WHERE path = ? AND artifact_kind = 'batch_output' AND run_id <> ?
+            LIMIT 1
+            """,
+            (str(legacy), run_id, str(legacy), run_id),
+        ).fetchone()
+        return scoped if owner is not None else legacy
+
+    def _expected_page_path(
+        self,
+        run_id: str,
+        page_number: int,
+        *,
+        connection: sqlite3.Connection,
+    ) -> Path:
+        """Select a legacy first-owner path or this run's scoped page path."""
+
+        paths = self._workflow_paths()
+        legacy = paths.page_path(page_number).resolve()
+        scoped = paths.page_path(page_number, run_id=run_id).resolve()
+        registered = connection.execute(
+            """
+            SELECT artifact_path FROM pages
+            WHERE run_id = ? AND page_number = ?
+            """,
+            (run_id, page_number),
+        ).fetchone()
+        if registered is not None:
+            selected = Path(str(registered["artifact_path"])).resolve()
+            if selected not in {legacy, scoped}:
+                raise ProvenanceMismatchError(
+                    "registered page path is neither legacy nor run-scoped"
+                )
+            return selected
+        owner = connection.execute(
+            """
+            SELECT run_id FROM pages
+            WHERE artifact_path = ? AND run_id <> ?
+            LIMIT 1
+            """,
+            (str(legacy), run_id),
+        ).fetchone()
+        return scoped if owner is not None else legacy
 
     def _expected_context_path(self) -> Path:
         """Derive the singleton current-context projection path."""
@@ -1738,15 +2111,39 @@ class PipelineState:
                 connection.execute(
                     """
                     UPDATE review_items
-                    SET resolved = 0, resolution_note = NULL, resolved_by = NULL,
-                        resolved_at = NULL, payload_json = ?
+                    SET reason_code = ?, description = ?, blocking = ?,
+                        resolved = 0, resolution_note = NULL, resolved_by = NULL,
+                        resolved_at = NULL, payload_json = ?, created_at = ?
                     WHERE review_item_id = ?
                     """,
-                    (payload, item.review_item_id),
+                    (
+                        item.reason_code,
+                        item.description,
+                        int(item.blocking),
+                        payload,
+                        item.created_at.isoformat(),
+                        item.review_item_id,
+                    ),
                 )
                 return
             if existing["payload_json"] != payload:
                 raise ProvenanceMismatchError("review-item payload collision")
+            connection.execute(
+                """
+                UPDATE review_items
+                SET reason_code = ?, description = ?, blocking = ?,
+                    resolved = ?, created_at = ?
+                WHERE review_item_id = ?
+                """,
+                (
+                    item.reason_code,
+                    item.description,
+                    int(item.blocking),
+                    int(item.resolved),
+                    item.created_at.isoformat(),
+                    item.review_item_id,
+                ),
+            )
             return
         connection.execute(
             """

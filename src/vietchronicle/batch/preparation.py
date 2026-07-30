@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import unicodedata
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 from typing import Protocol
 
@@ -26,6 +27,7 @@ from vietchronicle.batch.models import (
     SourceSpan,
     IssueSeverity,
     ValidationIssue,
+    render_packet_text,
     utc_now,
 )
 from vietchronicle.batch.paths import WorkflowPaths
@@ -177,7 +179,11 @@ def initialize_workflow(
     return state, metadata, actual_reader
 
 
-def initial_context(metadata: RunMetadata) -> ProcessingContext:
+def initial_context(
+    metadata: RunMetadata,
+    *,
+    updated_at: datetime | None = None,
+) -> ProcessingContext:
     """Build the compact source-version context before any completed batch."""
 
     return ProcessingContext(
@@ -187,7 +193,7 @@ def initial_context(metadata: RunMetadata) -> ProcessingContext:
         context_id=ids.processing_context_id(metadata.document_version_id),
         last_completed_page=0,
         next_page=1,
-        updated_at=utc_now(),
+        updated_at=updated_at or utc_now(),
     )
 
 
@@ -200,16 +206,22 @@ def reconcile_current_context(
 
     authoritative = state.latest_context(metadata.run_id)
     if authoritative is None:
-        if paths.current_context.exists():
-            candidate = load_model(paths.current_context, ProcessingContext)
-            same_source = (
-                candidate.document_id == metadata.document_id
-                and candidate.document_version_id == metadata.document_version_id
-                and candidate.source_sha256 == metadata.source_sha256
+        checkpoint = state.checkpoint(metadata.run_id)
+        if (
+            int(checkpoint["last_completed_page"]) != 0
+            or checkpoint["last_completed_batch_id"] is not None
+            or checkpoint["last_fact_id"] is not None
+            or checkpoint["output_artifact_id"] is not None
+            or checkpoint["context_snapshot_id"] is not None
+        ):
+            raise ProvenanceMismatchError(
+                "checkpoint records completed work without a context snapshot"
             )
-            if same_source and candidate.last_completed_page == 0:
-                return candidate
-        authoritative = initial_context(metadata)
+        run = state.get_run(metadata.run_id)
+        authoritative = initial_context(
+            metadata,
+            updated_at=datetime.fromisoformat(str(run["created_at"])),
+        )
     if paths.current_context.exists():
         try:
             projected = load_model(paths.current_context, ProcessingContext)
@@ -276,7 +288,7 @@ def persist_page_payload(
 ) -> Path:
     """Persist and register one idempotent interim page artifact."""
 
-    artifact_path = paths.page_path(page.page_number)
+    artifact_path = state.expected_page_path(metadata.run_id, page.page_number)
     if artifact_path.exists():
         existing = load_model(artifact_path, PagePayload)
         if existing.model_dump(mode="json") != page.model_dump(mode="json"):
@@ -334,6 +346,7 @@ def inspect_pages(
             paths.extraction_issues,
             [issue.model_dump(mode="json") for issue in diagnostic_issues],
             "issue_id",
+            keep_existing_on_id_conflict=True,
         )
     return results
 
@@ -413,11 +426,13 @@ def prepare_claimed_batch(
         for warning in page.warnings
     ]
     warnings.append("context_pages_are_non_owning")
-    raw_text = _render_packet_text(before_pages, target_pages, after_pages, normalized=False)
-    normalized_text = _render_packet_text(
+    raw_text = render_packet_text(before_pages, target_pages, after_pages, normalized=False)
+    normalized_text = render_packet_text(
         before_pages, target_pages, after_pages, normalized=True
     )
-    created_at = utc_now()
+    claimed_at = batch["claimed_at"]
+    if claimed_at is None:
+        raise ProvenanceMismatchError("claimed batch has no claimed_at timestamp")
     packet_payload = {
         "schema_version": "1.0",
         "document_id": metadata.document_id,
@@ -450,20 +465,17 @@ def prepare_claimed_batch(
         "output_schema": BatchOutput.model_json_schema(mode="validation"),
         "content_hash": "0" * 64,
         "warnings": warnings,
-        "created_at": created_at.isoformat(),
+        "created_at": str(claimed_at),
     }
     packet_payload["content_hash"] = ids.packet_hash(packet_payload)
     packet = BatchPacket.model_validate(packet_payload)
-    packet_path = paths.packet_path(target_start, target_end)
+    packet_path = state.expected_packet_path(metadata.run_id, batch_id)
     if packet_path.exists():
-        existing_packet = load_model(packet_path, BatchPacket)
-        if (
-            existing_packet.run_id == metadata.run_id
-            and existing_packet.batch_id == batch_id
-            and existing_packet.claim_worker_id == worker_id
-            and existing_packet.claim_token == claim_token
-            and existing_packet.claim_attempt == int(batch["attempt_count"])
-        ):
+        try:
+            existing_packet = load_model(packet_path, BatchPacket)
+        except (OSError, ValueError):
+            existing_packet = None
+        if existing_packet == packet:
             packet = existing_packet
         else:
             atomic_write_model(packet_path, packet)
@@ -481,24 +493,3 @@ def prepare_claimed_batch(
         packet_sha256=packet_file_hash,
     )
     return packet
-
-
-def _render_packet_text(
-    before_pages: list[PagePayload],
-    target_pages: list[PagePayload],
-    after_pages: list[PagePayload],
-    *,
-    normalized: bool,
-) -> str:
-    """Render explicit page-role boundaries into packet aggregate text."""
-
-    sections: list[str] = []
-    for role, pages in (
-        ("CONTEXT_BEFORE", before_pages),
-        ("TARGET", target_pages),
-        ("CONTEXT_AFTER", after_pages),
-    ):
-        for page in pages:
-            page_text = page.normalized_text if normalized else page.raw_text
-            sections.append(f"[{role} PAGE {page.page_number}]\n{page_text}")
-    return "\n\n".join(sections)

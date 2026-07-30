@@ -1,1 +1,22 @@
-[]
+{
+  "schema_version": "1.0",
+  "manifest_id": "source-manifest-c2af789684f3b3434cbd",
+  "corpus_key": "dvsktt",
+  "documents": [
+    {
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "canonical_path": "data/raw/documents/Dai-viet-su-ki-toan-thu.pdf",
+      "filename": "Dai-viet-su-ki-toan-thu.pdf",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "size_bytes": 7101379,
+      "page_count": 2546,
+      "title": "Đại Việt sử ký toàn thư",
+      "edition": null,
+      "rights_evidence": null,
+      "classification": null
+    }
+  ],
+  "approval_status": "PROPOSED",
+  "approval_reference": null
+}

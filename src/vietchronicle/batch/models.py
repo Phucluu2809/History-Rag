@@ -551,6 +551,27 @@ class BatchContext(EvidenceRecord):
         return self
 
 
+def render_packet_text(
+    context_before: list[PagePayload],
+    target_pages: list[PagePayload],
+    context_after: list[PagePayload],
+    *,
+    normalized: bool,
+) -> str:
+    """Render the canonical aggregate packet text from ordered page payloads."""
+
+    sections: list[str] = []
+    for role, pages in (
+        ("CONTEXT_BEFORE", context_before),
+        ("TARGET", target_pages),
+        ("CONTEXT_AFTER", context_after),
+    ):
+        for page in pages:
+            page_text = page.normalized_text if normalized else page.raw_text
+            sections.append(f"[{role} PAGE {page.page_number}]\n{page_text}")
+    return "\n\n".join(sections)
+
+
 class BatchPacket(EvidenceRecord):
     """Self-contained packet for one five-page Codex worker iteration."""
 
@@ -652,6 +673,26 @@ class BatchPacket(EvidenceRecord):
             raise ValueError("batch_context target pages mismatch")
         if self.batch_context.context_after_page_numbers != after_numbers:
             raise ValueError("batch_context context_after pages mismatch")
+        expected_raw_text = render_packet_text(
+            self.context_before,
+            self.target_pages,
+            self.context_after,
+            normalized=False,
+        )
+        if self.raw_text != expected_raw_text:
+            raise ValueError(
+                "raw_text must exactly match canonical ordered packet page text"
+            )
+        expected_normalized_text = render_packet_text(
+            self.context_before,
+            self.target_pages,
+            self.context_after,
+            normalized=True,
+        )
+        if self.normalized_text != expected_normalized_text:
+            raise ValueError(
+                "normalized_text must exactly match canonical ordered packet page text"
+            )
         if not self.output_schema:
             raise ValueError("output_schema must not be empty")
         expected_output_schema = BatchOutput.model_json_schema(mode="validation")

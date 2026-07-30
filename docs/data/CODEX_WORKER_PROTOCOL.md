@@ -63,6 +63,12 @@ paths are respectively:
 - `data/knowledge/batches/batch_0026_0030.tmp.json`
 - `data/knowledge/batches/batch_0026_0030.json`
 
+Those paths are the legacy namespace retained for the first/registered pilot
+owner. If another run overlaps the same page range, SQLite selects isolated
+paths below `data/interim/{pages,batches}/runs/<run_id>/` and
+`data/knowledge/batches/runs/<run_id>/`. A worker must use the state selector;
+it must never infer or overwrite an artifact path merely from page numbers.
+
 Creation time, worker identity, retry number, and claim time must not affect a
 batch ID or a knowledge-record ID.
 
@@ -108,9 +114,9 @@ order shown:
    ownership into the current batch.
 9. **Extract typed output.** Follow Section 8, carry structural state and active
    entities, preserve/resolve open spans, and allow a zero-fact output.
-10. **Write the staged output.** Write only
-    `batch_NNNN_NNNN.tmp.json`; flush and close it before validation. Do not
-    overwrite the official output at this step.
+10. **Write the staged output.** Write only the state-selected sibling
+    `batch_NNNN_NNNN.tmp.json` (legacy or run-scoped); flush and close it before
+    validation. Do not overwrite the official output at this step.
 11. **Validate the Pydantic schema.** Parse with the Pydantic V2 `BatchOutput`
     contract with `extra="forbid"`; validate all nested records and provenance.
 12. **Validate evidence.** Resolve evidence either to an exact packet/context

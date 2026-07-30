@@ -141,6 +141,21 @@ def dry_run_result(
     )
     first_end = options.start_page + options.batch_size - 1
     current_batch_id = ids.batch_id(options.start_page, first_end)
+    if paths.database.is_file():
+        state = PipelineState(paths.database)
+        packet_path = state.preview_packet_path(
+            current_run_id,
+            options.start_page,
+            first_end,
+        )
+        output_path = state.preview_output_path(
+            current_run_id,
+            options.start_page,
+            first_end,
+        )
+    else:
+        packet_path = paths.packet_path(options.start_page, first_end)
+        output_path = paths.output_path(options.start_page, first_end)
     return OrchestratorResult(
         mode=mode,
         run_id=current_run_id,
@@ -150,8 +165,8 @@ def dry_run_result(
             f"would {mode} {current_batch_id}; no claim, file write, transition, "
             "or checkpoint was performed"
         ),
-        packet_path=paths.packet_path(options.start_page, first_end),
-        output_path=paths.output_path(options.start_page, first_end),
+        packet_path=packet_path,
+        output_path=output_path,
     )
 
 
@@ -191,10 +206,9 @@ def _prepare_one(
                 batch_id=inflight["batch_id"],
                 status=BatchStatus.REVIEW_REQUIRED,
                 message="stopped on unresolved review as requested",
-                packet_path=(
-                    None
-                    if inflight["packet_path"] is None
-                    else Path(inflight["packet_path"])
+                packet_path=state.expected_packet_path(
+                    metadata.run_id,
+                    str(inflight["batch_id"]),
                 ),
             )
         if current_status in {
@@ -224,9 +238,9 @@ def _prepare_one(
                 batch_id=packet.batch_id,
                 status=BatchStatus.PROCESSING,
                 message="requeued resolved/retryable work and prepared the same batch",
-                packet_path=paths.packet_path(
-                    packet.target_page_range.start_page,
-                    packet.target_page_range.end_page,
+                packet_path=state.expected_packet_path(
+                    metadata.run_id,
+                    packet.batch_id,
                 ),
             )
         if current_status == BatchStatus.CLAIMED and options.resume:
@@ -245,9 +259,9 @@ def _prepare_one(
                 batch_id=packet.batch_id,
                 status=BatchStatus.PROCESSING,
                 message="resumed original claim and prepared packet; waiting for Codex output",
-                packet_path=paths.packet_path(
-                    packet.target_page_range.start_page,
-                    packet.target_page_range.end_page,
+                packet_path=state.expected_packet_path(
+                    metadata.run_id,
+                    packet.batch_id,
                 ),
             )
         return OrchestratorResult(
@@ -257,7 +271,12 @@ def _prepare_one(
             status=current_status,
             message="existing batch requires completion/review/retry; no second claim made",
             packet_path=(
-                None if inflight["packet_path"] is None else Path(inflight["packet_path"])
+                None
+                if inflight["packet_path"] is None
+                else state.expected_packet_path(
+                    metadata.run_id,
+                    str(inflight["batch_id"]),
+                )
             ),
         )
     claim = state.claim_next_batch(metadata.run_id, options.worker_id)
@@ -284,9 +303,9 @@ def _prepare_one(
         batch_id=packet.batch_id,
         status=BatchStatus.PROCESSING,
         message="claimed and prepared one batch; waiting for Codex staged output",
-        packet_path=paths.packet_path(
-            packet.target_page_range.start_page,
-            packet.target_page_range.end_page,
+        packet_path=state.expected_packet_path(
+            metadata.run_id,
+            packet.batch_id,
         ),
     )
 
@@ -344,7 +363,10 @@ def _validate_one(
                 packet_path=(
                     None
                     if blocker["packet_path"] is None
-                    else Path(blocker["packet_path"])
+                    else state.expected_packet_path(
+                        metadata.run_id,
+                        str(blocker["batch_id"]),
+                    )
                 ),
             )
         completed = next(

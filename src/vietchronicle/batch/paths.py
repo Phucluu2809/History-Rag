@@ -2,8 +2,21 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from pathlib import Path
+
+RUN_ID_PATTERN = re.compile(r"^run-[0-9a-f]{20}$")
+
+
+def _run_scoped_directory(base: Path, run_id: str | None) -> Path:
+    """Return a safe optional run namespace beneath an artifact directory."""
+
+    if run_id is None:
+        return base
+    if not RUN_ID_PATTERN.fullmatch(run_id):
+        raise ValueError("run_id must match the deterministic run-<20 hex> format")
+    return base / "runs" / run_id
 
 
 @dataclass(frozen=True, slots=True)
@@ -108,22 +121,44 @@ class WorkflowPaths:
         ):
             path.mkdir(parents=True, exist_ok=True)
 
-    def packet_path(self, start_page: int, end_page: int) -> Path:
-        """Return a batch packet path."""
+    def packet_path(
+        self,
+        start_page: int,
+        end_page: int,
+        *,
+        run_id: str | None = None,
+    ) -> Path:
+        """Return the legacy or explicitly run-scoped batch packet path."""
 
-        return self.packets_dir / f"batch_{start_page:04d}_{end_page:04d}.json"
+        directory = _run_scoped_directory(self.packets_dir, run_id)
+        return directory / f"batch_{start_page:04d}_{end_page:04d}.json"
 
-    def output_path(self, start_page: int, end_page: int) -> Path:
-        """Return a finalized batch output path."""
+    def output_path(
+        self,
+        start_page: int,
+        end_page: int,
+        *,
+        run_id: str | None = None,
+    ) -> Path:
+        """Return the legacy or explicitly run-scoped finalized output path."""
 
-        return self.outputs_dir / f"batch_{start_page:04d}_{end_page:04d}.json"
+        directory = _run_scoped_directory(self.outputs_dir, run_id)
+        return directory / f"batch_{start_page:04d}_{end_page:04d}.json"
 
-    def temporary_output_path(self, start_page: int, end_page: int) -> Path:
-        """Return a staged batch output path."""
+    def temporary_output_path(
+        self,
+        start_page: int,
+        end_page: int,
+        *,
+        run_id: str | None = None,
+    ) -> Path:
+        """Return the legacy or explicitly run-scoped staged output path."""
 
-        return self.outputs_dir / f"batch_{start_page:04d}_{end_page:04d}.tmp.json"
+        directory = _run_scoped_directory(self.outputs_dir, run_id)
+        return directory / f"batch_{start_page:04d}_{end_page:04d}.tmp.json"
 
-    def page_path(self, page_number: int) -> Path:
-        """Return one per-page interim JSON path."""
+    def page_path(self, page_number: int, *, run_id: str | None = None) -> Path:
+        """Return the legacy or explicitly run-scoped per-page interim path."""
 
-        return self.pages_dir / f"page_{page_number:04d}.json"
+        directory = _run_scoped_directory(self.pages_dir, run_id)
+        return directory / f"page_{page_number:04d}.json"

@@ -9,7 +9,7 @@
 | Run ID | run-00d8dabca43cff5149b2 |
 | Run status | COMPLETED |
 | Workflow version | 1.0.0 |
-| SQLite schema version | 1.3 |
+| SQLite schema version | 1.4 |
 | Document ID | document-dvsktt |
 | Document version ID | document-version-66aaeef47228c52e0cea |
 | Source SHA-256 | 46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2 |

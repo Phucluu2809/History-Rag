@@ -18,6 +18,10 @@ processing.
 - Never put derived output in `data/raw/` and never modify the source PDF.
 - Use one packet and one output per batch. Do not consolidate results into a
   single `data.json`.
+- Treat artifact paths returned by the SQLite state selector as authoritative.
+  The first owner may use the legacy `batch_NNNN_NNNN.json` path; an overlapping
+  run uses `runs/<run_id>/...` so it cannot overwrite another run's packet,
+  page, staged output, or official output.
 - For target pages 26--30, use page 25 only as `context_before` and page 31
   only as `context_after`.
 - Do not delete files or directories as part of batch processing.
@@ -58,7 +62,8 @@ this order:
 7. Read exactly the five target pages, in page order.
 8. Read all `context_after` pages.
 9. Extract records according to the packet schema and rules.
-10. Write the candidate output to `data/knowledge/batches/batch_NNNN_NNNN.tmp.json`.
+10. Write the candidate output to the state-selected sibling
+    `batch_NNNN_NNNN.tmp.json` path (legacy or run-scoped).
 11. Validate the candidate with the Pydantic V2 output model.
 12. Validate every evidence `SourceSpan` against packet text and provenance.
 13. Validate target-page ownership.
