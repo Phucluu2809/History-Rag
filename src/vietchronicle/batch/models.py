@@ -1,4 +1,4 @@
-"""Strict Pydantic V2 contracts for persistent five-page processing batches."""
+"""Strict Pydantic V2 contracts for persistent bounded processing batches."""
 
 from __future__ import annotations
 
@@ -573,7 +573,12 @@ def render_packet_text(
 
 
 class BatchPacket(EvidenceRecord):
-    """Self-contained packet for one five-page Codex worker iteration."""
+    """Self-contained packet for one Codex worker iteration.
+
+    Normal packets contain five target pages.  The terminal packet may contain
+    one to four pages when the immutable source ends before another complete
+    five-page window.
+    """
 
     run_id: NonEmptyString
     claim_worker_id: NonEmptyString
@@ -614,8 +619,8 @@ class BatchPacket(EvidenceRecord):
         )
         if [page.page_number for page in self.target_pages] != expected_targets:
             raise ValueError("target_pages must exactly cover target_page_range")
-        if len(self.target_pages) != 5:
-            raise ValueError("a normal workflow batch must contain exactly 5 target pages")
+        if len(self.target_pages) > 5:
+            raise ValueError("a workflow batch cannot contain more than 5 target pages")
         before_numbers = [page.page_number for page in self.context_before]
         after_numbers = [page.page_number for page in self.context_after]
         if before_numbers and before_numbers != list(

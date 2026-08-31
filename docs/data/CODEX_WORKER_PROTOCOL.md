@@ -9,9 +9,10 @@ machine.
 
 This is a local data-processing protocol only. It does not implement or enable
 retrieval, embeddings, GraphRAG, answer generation, external model calls, a
-public API, a public UI, or full-PDF processing. During this milestone, only the
-26--30 pilot batch is processed, with page 25 before it and page 31 after it as
-boundary context. Pages 1, 3, and 5 are diagnostic checks, not extra batches.
+public API, or a public UI. The 2026-07-31 operator work order authorizes a
+separate full-corpus work-in-progress run over physical PDF pages 1--2546,
+performed directly by Codex with no corpus egress. The completed 26--30 pilot
+remains a separate immutable regression run and is not the full-run checkpoint.
 
 ## 2. State and artifact authority
 
@@ -44,11 +45,14 @@ or external LLM call is permitted by this protocol.
 
 ## 3. Batch identity and page roles
 
-Page numbers are one-based and inclusive. A normal batch has exactly five
-target pages, up to one preceding context page, and up to one following context
-page when those pages exist in the source.
+Page numbers are physical-PDF, one-based and inclusive. A normal batch has
+exactly five target pages, up to one preceding context page, and up to one
+following context page when those pages exist in the source. Since the source
+has 2,546 pages, the final batch is the terminal short batch
+`batch-dvsktt-2546-2546`; short batches are forbidden anywhere except source
+EOF.
 
-For the pilot:
+The retained pilot is:
 
 | Role | Pages |
 |---|---:|
@@ -71,6 +75,14 @@ it must never infer or overwrite an artifact path merely from page numbers.
 
 Creation time, worker identity, retry number, and claim time must not affect a
 batch ID or a knowledge-record ID.
+
+The full run uses an independent `run_id`, initial checkpoint 0, and initial
+context with `next_page=1`. It schedules 510 batches: 509 complete five-page
+windows and the terminal page 2546. Reaching pages 26--30 in that run does not
+reuse the pilot claim, packet, output, context, or checkpoint. Canonical record
+IDs may recur across independent runs only when their complete typed payload
+and immutable provenance are byte-equivalent; SQLite stores run membership
+separately.
 
 ## 4. Preconditions
 
@@ -108,8 +120,9 @@ order shown:
    hash, source provenance, exact page roles, and embedded context snapshot.
 6. **Read `context_before`.** Use it only to understand or complete a boundary;
    do not emit records owned by an earlier batch.
-7. **Read the five target pages.** Read them in ascending page order and retain
-   page-local evidence coordinates.
+7. **Read the target pages.** Read five pages in ascending order, except for
+   the one-page terminal source batch, and retain page-local evidence
+   coordinates.
 8. **Read `context_after`.** Use it to detect continuation; it cannot transfer
    ownership into the current batch.
 9. **Extract typed output.** Follow Section 8, carry structural state and active
@@ -143,8 +156,10 @@ order shown:
 19. **Render progress.** Generate `PROGRESS.md` from committed SQLite plus the
     validated context projection. Also render after a recorded failure or
     review-required result.
-20. **Stop.** Return success for this one batch. Never start another batch
-    implicitly.
+20. **Stop the iteration.** Return success for this one batch. A finite outer
+    Codex session may begin the next iteration only after re-reading
+    `AGENTS.md`, the current projection, and SQLite. It must stop immediately
+    on review or failure and never hold two claims.
 
 Steps 1--20 form one logical iteration even if it crosses process boundaries.
 In `prepare-only` mode, the orchestrator claims/prepares the batch and pauses
@@ -382,7 +397,8 @@ different committed artifact.
 
 ## 12. Orchestration modes and bounds
 
-The bounded orchestrator supports two internal modes:
+The bounded orchestrator supports two internal modes and never invokes a
+model:
 
 - `prepare-only`: select/claim one eligible batch, create its packet without an
   LLM or network call, and pause for a Codex-created staged output.
@@ -392,13 +408,16 @@ The bounded orchestrator supports two internal modes:
 It must also honor `--start-page`, `--end-page`, `--batch-size`,
 `--max-batches`, `--resume`, `--stop-on-review`, and `--dry-run`. A dry run may
 report intended operations but cannot claim, write, transition, or checkpoint.
-`max-batches` is always finite; no mode may create an unbounded loop.
+Each CLI invocation performs at most one action for one batch. `max-batches`
+remains a finite supervisor bound, not permission to claim multiple batches in
+one worker iteration.
 
 Representative internal commands are:
 
 ```powershell
 python scripts/prepare_batch.py --start-page 26 --page-count 5 --context-before 1 --context-after 1
 python scripts/run_batch_loop.py --start-page 26 --end-page 40 --batch-size 5 --max-batches 3 --resume --stop-on-review
+python scripts/run_batch_loop.py --start-page 1 --end-page 2546 --batch-size 5 --max-batches 510 --resume --stop-on-review
 python scripts/render_progress.py
 python scripts/resolve_review_item.py --run-id RUN_ID --review-item-id REVIEW_ID --reviewer OPERATOR --resolution-note "auditable decision"
 python scripts/migrate_pilot_artifacts.py --run-id RUN_ID
@@ -428,9 +447,9 @@ Render after completion, a recorded failure, or a review-required stop. If the
 renderer fails after a state transaction, leave authoritative state intact and
 rerun the renderer; never roll back or fabricate progress by editing Markdown.
 
-## 14. Pilot completion checklist
+## 14. Pilot regression and full-run gates
 
-Stop after the 26--30 pilot demonstrates all of the following:
+The retained 26--30 pilot must continue to demonstrate all of the following:
 
 - the packet contains target pages 26--30 and context pages 25 and 31;
 - SQLite permits one claim and rejects a concurrent second claim;
@@ -444,6 +463,19 @@ Stop after the 26--30 pilot demonstrates all of the following:
 - an incomplete boundary remains as an open span;
 - a simulated crash resumes from SQLite consistently; and
 - pages 1, 3, and 5 were checked independently without becoming completed
-  knowledge batches.
+  pilot knowledge batches.
 
-Do not claim or process the next batch after the pilot.
+Before and throughout the separate full run, additionally require:
+
+- source SHA-256 and physical page count remain exactly registered;
+- the first batch is pages 1--5 with no `context_before` and page 6 as
+  non-owning `context_after`;
+- image-only pages retain warnings and never cause invented text;
+- the final batch is 2546--2546 with page 2545 as `context_before` and no
+  `context_after`;
+- the pilot and full run may share canonical IDs only for identical typed
+  payloads while retaining separate run occurrences;
+- an unreviewed outgoing OpenSpan at source EOF cannot advance the checkpoint;
+- every iteration stops on review or failure; and
+- no external API, network service, automatic model adapter, retrieval,
+  embedding, GraphRAG, UI, or answer generation is used.

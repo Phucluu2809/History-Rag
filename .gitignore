@@ -6,3 +6,16 @@ __pycache__/
 data/indexes/history.sqlite
 notebooklm-mcp-cli/
 .external/MinerU/
+*.log
+
+# Full-corpus work-in-progress artifacts. Existing tracked pilot fixtures remain
+# tracked; these rules prevent hundreds of newly generated batch/page files
+# from being added accidentally.
+data/interim/pages/page_*.json
+data/interim/pages/runs/
+data/interim/batches/batch_*.json
+data/interim/batches/runs/
+data/knowledge/batches/batch_*.json
+data/knowledge/batches/runs/
+data/state/*.sqlite-wal
+data/state/*.sqlite-shm

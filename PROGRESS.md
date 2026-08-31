@@ -6,42 +6,44 @@
 
 | Field | Value |
 | --- | --- |
-| Run ID | run-00d8dabca43cff5149b2 |
-| Run status | COMPLETED |
+| Run ID | run-b0eeb70a2328eef98d20 |
+| Run status | ACTIVE |
 | Workflow version | 1.0.0 |
-| SQLite schema version | 1.4 |
+| SQLite schema version | 1.5 |
 | Document ID | document-dvsktt |
 | Document version ID | document-version-66aaeef47228c52e0cea |
 | Source SHA-256 | 46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2 |
 | Projection status | SYNCHRONIZED |
 | Active batch | none |
-| Batch statuses | COMPLETED: 1 |
-| State updated at | 2026-07-27T06:02:57.779192+00:00 |
+| Batch statuses | COMPLETED: 1, PENDING: 509 |
+| State updated at | 2026-07-30T23:19:09.520770+00:00 |
 
 ## 2. Current structural context
 
 | Field | Value |
 | --- | --- |
-| Section | Đại Việt Sử Ký Ngoại Kỷ Toàn Thư |
-| Volume | Quyển I |
-| Chronicle | Kỷ Hồng Bàng Thị |
+| Section | Mục lục |
+| Volume | — |
+| Chronicle | — |
 | Dynasty | — |
-| Ruler | Hùng Vương |
+| Ruler | — |
 | Regnal era | — |
 
 ## 3. Last completed page
 
 | Last completed page | Next page | Last batch | Last fact ID |
 | --- | --- | --- | --- |
-| 30 | 31 | batch-dvsktt-0026-0030 | fact-ef6bda8b11d38c0f31f0 |
+| 5 | 6 | batch-dvsktt-0001-0005 | — |
 
 ## 4. Next pending batch
 
-_None._
+| Batch | Pages | Status | Attempts |
+| --- | --- | --- | --- |
+| batch-dvsktt-0006-0010 | 6–10 | PENDING | 0 |
 
 ## 5. Completed batch count
 
-**1 of 1 scheduled batches completed.**
+**1 of 510 scheduled batches completed.**
 
 ## 6. Review-required batches
 
@@ -53,44 +55,28 @@ _None._
 
 ## 8. Open spans
 
-| State | Open span ID | Kind | Start | Last seen | Continue at | Origin |
-| --- | --- | --- | --- | --- | --- | --- |
-| ACTIVE | open-span-1be40969e98006ade500 | chronicle_narrative | 30 | 30 | 31 | batch-dvsktt-0026-0030 |
+_None._
 
 ## 9. Current active entities
 
-| # | Entity |
-| --- | --- |
-| 1 | Hùng Vương |
-| 2 | Văn Lang |
-| 3 | Phong Châu |
+_None._
 
 ## 10. Recent batch history
 
 | At | Batch | From | To | Worker | Note |
 | --- | --- | --- | --- | --- | --- |
-| 2026-07-27T06:02:57.780247+00:00 | batch-dvsktt-0026-0030 | VALIDATED | COMPLETED | codex-worker | artifacts, context snapshot, and checkpoint committed |
-| 2026-07-27T06:02:46.100110+00:00 | batch-dvsktt-0026-0030 | EXTRACTED | VALIDATED | codex-worker | evidence, ownership, identity, and OpenSpan validation passed |
-| 2026-07-27T06:02:46.091139+00:00 | batch-dvsktt-0026-0030 | PROCESSING | EXTRACTED | codex-worker | candidate output passed Pydantic schema validation |
-| 2026-07-27T05:59:50.498623+00:00 | batch-dvsktt-0026-0030 | CLAIMED | PROCESSING | codex-worker | batch packet prepared without LLM |
-| 2026-07-27T05:59:50.286462+00:00 | batch-dvsktt-0026-0030 | PENDING | CLAIMED | codex-worker | atomic claim |
-| 2026-07-27T05:59:50.281489+00:00 | batch-dvsktt-0026-0030 | FAILED_RETRYABLE | PENDING | codex-worker | explicit resume recovery |
-| 2026-07-27T05:59:29.919790+00:00 | batch-dvsktt-0026-0030 | PROCESSING | FAILED_RETRYABLE | codex-worker | 12 validation errors for BatchOutput<br>document_id<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>document_version_id<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>source_sha256<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/mi |
-| 2026-07-27T05:58:19.805399+00:00 | batch-dvsktt-0026-0030 | CLAIMED | PROCESSING | codex-worker | batch packet prepared without LLM |
-| 2026-07-27T05:58:19.544360+00:00 | batch-dvsktt-0026-0030 | PENDING | CLAIMED | codex-worker | atomic claim |
+| 2026-07-30T23:19:09.521767+00:00 | batch-dvsktt-0001-0005 | VALIDATED | COMPLETED | codex-direct | artifacts, context snapshot, and checkpoint committed |
+| 2026-07-30T23:19:09.490942+00:00 | batch-dvsktt-0001-0005 | EXTRACTED | VALIDATED | codex-direct | evidence, ownership, identity, and OpenSpan validation passed |
+| 2026-07-30T23:19:09.462658+00:00 | batch-dvsktt-0001-0005 | PROCESSING | EXTRACTED | codex-direct | candidate output passed Pydantic schema validation |
+| 2026-07-30T23:17:52.859129+00:00 | batch-dvsktt-0001-0005 | CLAIMED | PROCESSING | codex-direct | batch packet prepared without LLM |
+| 2026-07-30T23:17:52.598868+00:00 | batch-dvsktt-0001-0005 | PENDING | CLAIMED | codex-direct | atomic claim |
 
 ## 11. Validation summary
 
-Total issues: **2**; blocking: **1**.
+Total issues: **0**; blocking: **0**.
 
-| Severity | Issues | Blocking |
-| --- | --- | --- |
-| ERROR | 1 | 1 |
-| WARNING | 1 | 0 |
+_None._
 
 ### Recent validation issues
 
-| At | Batch | Severity | Code | Blocking | Message |
-| --- | --- | --- | --- | --- | --- |
-| 2026-07-27T05:59:29.911814+00:00 | batch-dvsktt-0026-0030 | ERROR | OUTPUT_SCHEMA_INVALID | yes | ValidationError: 12 validation errors for BatchOutput<br>document_id<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>document_version_id<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>source_sha256<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>output_id<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>batch_id<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>packet_content_hash<br>  Field required [type=missing, input_value={}, input_type=dict]<br>    For further information visit https://errors.pydantic.dev/2.5/v/missing<br>batch_context_id<br>  Field require |
-| 2026-07-27T05:58:20.258237+00:00 | diagnostic-page-0001 | WARNING | PAGE_EXTRACTION_WARNING | no | Page 1: empty_text_page |
+_None._

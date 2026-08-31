@@ -236,6 +236,7 @@ def validate_output_against_packet(
     *,
     state: PipelineState | None = None,
     run_id: str | None = None,
+    source_page_count: int | None = None,
 ) -> None:
     """Enforce evidence, ownership, references, IDs, and open-span continuity."""
 
@@ -447,6 +448,15 @@ def validate_output_against_packet(
         expected_last_fact_id = packet.current_context.last_fact_id
     if output.next_context.last_fact_id != expected_last_fact_id:
         raise ValueError("next_context last_fact_id is not preserved correctly")
+    if (
+        source_page_count is not None
+        and target_end == source_page_count
+        and output.open_spans
+        and not output.review_required
+    ):
+        raise ValueError(
+            "source-EOF output cannot complete with an unreviewed outgoing OpenSpan"
+        )
 
     all_ids = _all_deterministic_record_ids(output)
     if len(all_ids) != len(set(all_ids)):
@@ -457,12 +467,15 @@ def validate_output_against_packet(
         with state.read_connection() as connection:
             for record_id in all_ids:
                 existing = connection.execute(
-                    "SELECT * FROM generated_records WHERE record_id = ?",
-                    (record_id,),
+                    """
+                    SELECT * FROM generated_records
+                    WHERE run_id = ? AND record_id = ?
+                    """,
+                    (run_id, record_id),
                 ).fetchone()
-                if existing is not None and (
-                    existing["run_id"] != run_id
-                    or existing["batch_id"] != output.batch_id
+                if (
+                    existing is not None
+                    and existing["batch_id"] != output.batch_id
                 ):
                     raise ValueError(
                         f"deterministic record ID already owned by another batch: {record_id}"
@@ -549,7 +562,13 @@ def validate_and_commit(
         )
         status = BatchStatus.EXTRACTED
     try:
-        validate_output_against_packet(packet, output, state=state, run_id=run_id)
+        validate_output_against_packet(
+            packet,
+            output,
+            state=state,
+            run_id=run_id,
+            source_page_count=state.document_page_count(run_id),
+        )
     except (ValueError, ProvenanceMismatchError) as exc:
         issue = validation_issue_for_exception(packet, "OUTPUT_INVARIANT_INVALID", exc)
         state.save_validation_issues(run_id, [issue])

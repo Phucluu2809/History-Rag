@@ -91,6 +91,27 @@ class PyPdf2PageTextReader:
             )
         return self._reader.pages[page_number - 1].extract_text() or ""
 
+    def has_embedded_images(self, page_number: int) -> bool:
+        """Report whether a page contains at least one PDF image XObject."""
+
+        if page_number < 1 or page_number > self.page_count:
+            raise ValueError(
+                f"page {page_number} outside source range 1..{self.page_count}"
+            )
+        page = self._reader.pages[page_number - 1]
+        resources = page.get("/Resources")
+        if resources is None:
+            return False
+        resources = resources.get_object()
+        xobjects = resources.get("/XObject")
+        if xobjects is None:
+            return False
+        xobjects = xobjects.get_object()
+        return any(
+            item.get_object().get("/Subtype") == "/Image"
+            for item in xobjects.values()
+        )
+
 
 @dataclass(frozen=True, slots=True)
 class RunMetadata:
@@ -133,6 +154,13 @@ def initialize_workflow(
     if end_page > actual_reader.page_count:
         raise ValueError(
             f"end page {end_page} exceeds PDF page count {actual_reader.page_count}"
+        )
+    if (
+        (end_page - start_page + 1) % batch_size != 0
+        and end_page != actual_reader.page_count
+    ):
+        raise ValueError(
+            "a short terminal batch is allowed only when the run ends at source EOF"
         )
     source_hash = sha256_file(paths.source_pdf)
     logical_document_id = ids.document_id()
@@ -267,6 +295,9 @@ def extract_page_payload(
         )
     else:
         warnings.append("empty_text_page")
+        has_images = getattr(reader, "has_embedded_images", None)
+        if callable(has_images) and has_images(page_number):
+            warnings.append("native_text_empty_with_embedded_image")
     return PagePayload(
         document_id=metadata.document_id,
         document_version_id=metadata.document_version_id,

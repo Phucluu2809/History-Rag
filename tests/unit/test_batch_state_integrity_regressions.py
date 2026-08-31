@@ -291,7 +291,7 @@ def test_schema_13_pages_migrate_without_loss_and_allow_overlapping_runs(
         ).fetchone()[0]
     assert after == before
     assert primary_key == {"run_id": 1, "page_id": 2}
-    assert schema_version == SQLITE_SCHEMA_VERSION == "1.4"
+    assert schema_version == SQLITE_SCHEMA_VERSION == "1.5"
 
     second = prepare_workflow(
         initialize_fake_workflow(tmp_path, start_page=31, end_page=35)

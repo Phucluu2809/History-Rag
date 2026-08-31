@@ -21,6 +21,12 @@ that affects the task, do not infer a product choice or implement that
 feature. Limit work to documentation, safe investigation or a proposed ADR,
 then ask the project owner to decide.
 
+A repository-operator task may record a narrower, local data-processing work
+order in both `PROJECT_PROFILE.md` and `AGENTS.md`. Such a work order overrides
+the Draft gate only for the exact source/artifact operations it names. It does
+not resolve owner-controlled legal metadata or authorize adjacent retrieval,
+model-provider, generation, interface, deployment, or publication choices.
+
 ## Source-of-truth order
 
 For VietChronicle, use this order when documents conflict:

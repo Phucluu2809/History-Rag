@@ -1,4 +1,4 @@
-"""Internal CLI for claiming and preparing one five-page batch packet."""
+"""Internal CLI for claiming and preparing one bounded batch packet."""
 
 from __future__ import annotations
 
@@ -24,7 +24,10 @@ def parse_args() -> argparse.Namespace:
     """Parse bounded internal preparation arguments."""
 
     parser = argparse.ArgumentParser(
-        description="Claim and prepare one offline five-page VietChronicle batch."
+        description=(
+            "Claim and prepare one offline VietChronicle batch "
+            "(normally five pages; 1-4 only for the terminal source batch)."
+        )
     )
     parser.add_argument("--start-page", type=int, required=True)
     parser.add_argument("--page-count", type=int, default=5)
@@ -42,14 +45,14 @@ def main() -> int:
     """Prepare one packet and optionally persist independent page diagnostics."""
 
     args = parse_args()
-    if args.page_count != 5:
-        raise ValueError("--page-count must be exactly 5")
+    if not 1 <= args.page_count <= 5:
+        raise ValueError("--page-count must be between 1 and 5")
     end_page = args.start_page + args.page_count - 1
     paths = WorkflowPaths(args.root.resolve())
     options = LoopOptions(
         start_page=args.start_page,
         end_page=end_page,
-        batch_size=args.page_count,
+        batch_size=5,
         max_batches=1,
         resume=args.resume,
         dry_run=args.dry_run,
@@ -63,7 +66,7 @@ def main() -> int:
             paths,
             start_page=args.start_page,
             end_page=end_page,
-            batch_size=args.page_count,
+            batch_size=5,
         )
         inspect_pages(paths, state, metadata, reader, args.inspect_page)
     sys.stdout.write(

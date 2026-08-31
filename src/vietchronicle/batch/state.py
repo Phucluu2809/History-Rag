@@ -25,7 +25,7 @@ from vietchronicle.batch.models import (
 )
 from vietchronicle.batch.paths import WorkflowPaths
 
-SQLITE_SCHEMA_VERSION = "1.4"
+SQLITE_SCHEMA_VERSION = "1.5"
 
 
 class BatchStatus(StrEnum):
@@ -288,7 +288,7 @@ class PipelineState:
             UNIQUE (run_id, open_span_id)
         );
         CREATE TABLE IF NOT EXISTS context_snapshots (
-            snapshot_id TEXT PRIMARY KEY,
+            snapshot_id TEXT NOT NULL,
             run_id TEXT NOT NULL REFERENCES runs(run_id),
             batch_id TEXT NOT NULL,
             document_id TEXT NOT NULL,
@@ -299,10 +299,11 @@ class PipelineState:
             context_path TEXT NOT NULL,
             payload_json TEXT NOT NULL,
             created_at TEXT NOT NULL,
+            PRIMARY KEY (run_id, snapshot_id),
             UNIQUE (run_id, batch_id)
         );
         CREATE TABLE IF NOT EXISTS validation_issues (
-            issue_id TEXT PRIMARY KEY,
+            issue_id TEXT NOT NULL,
             run_id TEXT NOT NULL REFERENCES runs(run_id),
             batch_id TEXT NOT NULL,
             severity TEXT NOT NULL,
@@ -310,10 +311,11 @@ class PipelineState:
             message TEXT NOT NULL,
             blocks_completion INTEGER NOT NULL,
             payload_json TEXT NOT NULL,
-            created_at TEXT NOT NULL
+            created_at TEXT NOT NULL,
+            PRIMARY KEY (run_id, issue_id)
         );
         CREATE TABLE IF NOT EXISTS review_items (
-            review_item_id TEXT PRIMARY KEY,
+            review_item_id TEXT NOT NULL,
             run_id TEXT NOT NULL REFERENCES runs(run_id),
             batch_id TEXT NOT NULL,
             reason_code TEXT NOT NULL,
@@ -325,7 +327,8 @@ class PipelineState:
             resolved_at TEXT,
             resolution_history_json TEXT NOT NULL DEFAULT '[]',
             payload_json TEXT NOT NULL,
-            created_at TEXT NOT NULL
+            created_at TEXT NOT NULL,
+            PRIMARY KEY (run_id, review_item_id)
         );
         CREATE TABLE IF NOT EXISTS checkpoints (
             checkpoint_id TEXT PRIMARY KEY,
@@ -340,12 +343,23 @@ class PipelineState:
             context_snapshot_id TEXT,
             updated_at TEXT NOT NULL
         );
-        CREATE TABLE IF NOT EXISTS generated_records (
+        CREATE TABLE IF NOT EXISTS canonical_records (
             record_id TEXT PRIMARY KEY,
+            document_id TEXT NOT NULL,
+            document_version_id TEXT NOT NULL,
+            source_sha256 TEXT NOT NULL,
+            record_type TEXT NOT NULL,
+            payload_sha256 TEXT NOT NULL,
+            payload_json TEXT NOT NULL,
+            created_at TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS generated_records (
             run_id TEXT NOT NULL REFERENCES runs(run_id),
             batch_id TEXT NOT NULL,
+            record_id TEXT NOT NULL REFERENCES canonical_records(record_id),
             record_type TEXT NOT NULL,
-            created_at TEXT NOT NULL
+            created_at TEXT NOT NULL,
+            PRIMARY KEY (run_id, record_id)
         );
         CREATE TABLE IF NOT EXISTS batch_transitions (
             transition_id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -422,6 +436,11 @@ class PipelineState:
                     "ALTER TABLE open_spans ADD COLUMN "
                     "resolved_by_fact_ids_json TEXT NOT NULL DEFAULT '[]'"
                 )
+            connection.commit()
+            self._migrate_validation_issues_primary_key(connection)
+            self._migrate_review_items_primary_key(connection)
+            self._migrate_context_snapshots_primary_key(connection)
+            self._migrate_generated_records_registry(connection)
             # current_context.json is a mutable projection, not an immutable
             # per-batch artifact. Historical context is retained authoritatively
             # in context_snapshots; stale legacy registrations would otherwise
@@ -521,6 +540,392 @@ class PipelineState:
             )
             connection.execute("DROP TABLE pages")
             connection.execute("ALTER TABLE pages_schema_v14 RENAME TO pages")
+            connection.commit()
+        except Exception:
+            connection.rollback()
+            raise
+
+    @staticmethod
+    def _primary_key_layout(
+        connection: sqlite3.Connection,
+        table_name: str,
+    ) -> dict[str, int]:
+        """Return the ordered SQLite primary-key columns for ``table_name``."""
+
+        return {
+            str(row["name"]): int(row["pk"])
+            for row in connection.execute(
+                f"PRAGMA table_info({table_name})"
+            ).fetchall()
+            if int(row["pk"]) > 0
+        }
+
+    @classmethod
+    def _migrate_validation_issues_primary_key(
+        cls,
+        connection: sqlite3.Connection,
+    ) -> None:
+        """Allow one deterministic issue occurrence per run.
+
+        Issue IDs intentionally exclude run identity.  The same source,
+        packet, and validation failure may therefore recur in an independent
+        run and must not be silently discarded by a global primary key.
+        """
+
+        primary_key = cls._primary_key_layout(connection, "validation_issues")
+        if primary_key == {"run_id": 1, "issue_id": 2}:
+            return
+        if primary_key != {"issue_id": 1}:
+            raise StateError(
+                "unsupported validation_issues primary-key layout during migration"
+            )
+        try:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute(
+                """
+                CREATE TABLE validation_issues_schema_v15 (
+                    issue_id TEXT NOT NULL,
+                    run_id TEXT NOT NULL REFERENCES runs(run_id),
+                    batch_id TEXT NOT NULL,
+                    severity TEXT NOT NULL,
+                    code TEXT NOT NULL,
+                    message TEXT NOT NULL,
+                    blocks_completion INTEGER NOT NULL,
+                    payload_json TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (run_id, issue_id)
+                )
+                """
+            )
+            connection.execute(
+                """
+                INSERT INTO validation_issues_schema_v15(
+                    issue_id, run_id, batch_id, severity, code, message,
+                    blocks_completion, payload_json, created_at
+                )
+                SELECT
+                    issue_id, run_id, batch_id, severity, code, message,
+                    blocks_completion, payload_json, created_at
+                FROM validation_issues
+                """
+            )
+            connection.execute("DROP TABLE validation_issues")
+            connection.execute(
+                "ALTER TABLE validation_issues_schema_v15 "
+                "RENAME TO validation_issues"
+            )
+            connection.commit()
+        except Exception:
+            connection.rollback()
+            raise
+
+    @classmethod
+    def _migrate_review_items_primary_key(
+        cls,
+        connection: sqlite3.Connection,
+    ) -> None:
+        """Allow one deterministic review-item occurrence per run."""
+
+        primary_key = cls._primary_key_layout(connection, "review_items")
+        if primary_key == {"run_id": 1, "review_item_id": 2}:
+            return
+        if primary_key != {"review_item_id": 1}:
+            raise StateError(
+                "unsupported review_items primary-key layout during migration"
+            )
+        try:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute(
+                """
+                CREATE TABLE review_items_schema_v15 (
+                    review_item_id TEXT NOT NULL,
+                    run_id TEXT NOT NULL REFERENCES runs(run_id),
+                    batch_id TEXT NOT NULL,
+                    reason_code TEXT NOT NULL,
+                    description TEXT NOT NULL,
+                    blocking INTEGER NOT NULL,
+                    resolved INTEGER NOT NULL,
+                    resolution_note TEXT,
+                    resolved_by TEXT,
+                    resolved_at TEXT,
+                    resolution_history_json TEXT NOT NULL DEFAULT '[]',
+                    payload_json TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (run_id, review_item_id)
+                )
+                """
+            )
+            connection.execute(
+                """
+                INSERT INTO review_items_schema_v15(
+                    review_item_id, run_id, batch_id, reason_code, description,
+                    blocking, resolved, resolution_note, resolved_by,
+                    resolved_at, resolution_history_json, payload_json,
+                    created_at
+                )
+                SELECT
+                    review_item_id, run_id, batch_id, reason_code, description,
+                    blocking, resolved, resolution_note, resolved_by,
+                    resolved_at, resolution_history_json, payload_json,
+                    created_at
+                FROM review_items
+                """
+            )
+            connection.execute("DROP TABLE review_items")
+            connection.execute(
+                "ALTER TABLE review_items_schema_v15 RENAME TO review_items"
+            )
+            connection.commit()
+        except Exception:
+            connection.rollback()
+            raise
+
+    @staticmethod
+    def _typed_output_records(
+        output: BatchOutput,
+    ) -> list[tuple[object, str, str]]:
+        """Return each generated record, its deterministic ID, and type."""
+
+        return [
+            *[(record, record.fact_id, "FactUnit") for record in output.facts],
+            *[
+                (record, record.entity_mention_id, "EntityMention")
+                for record in output.entity_mentions
+            ],
+            *[
+                (record, record.temporal_expression_id, "TemporalExpression")
+                for record in output.temporal_expressions
+            ],
+            *[
+                (record, record.event_mention_id, "EventMention")
+                for record in output.event_mentions
+            ],
+        ]
+
+    @classmethod
+    def _migrate_context_snapshots_primary_key(
+        cls,
+        connection: sqlite3.Connection,
+    ) -> None:
+        """Permit the same deterministic context snapshot in separate runs."""
+
+        primary_key = cls._primary_key_layout(connection, "context_snapshots")
+        if primary_key == {"run_id": 1, "snapshot_id": 2}:
+            return
+        if primary_key != {"snapshot_id": 1}:
+            raise StateError(
+                "unsupported context_snapshots primary-key layout during migration"
+            )
+        try:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute(
+                "DROP TRIGGER IF EXISTS complete_requires_durable_state"
+            )
+            connection.execute(
+                """
+                CREATE TABLE context_snapshots_schema_v15 (
+                    snapshot_id TEXT NOT NULL,
+                    run_id TEXT NOT NULL REFERENCES runs(run_id),
+                    batch_id TEXT NOT NULL,
+                    document_id TEXT NOT NULL,
+                    document_version_id TEXT NOT NULL,
+                    source_sha256 TEXT NOT NULL,
+                    last_completed_page INTEGER NOT NULL
+                        CHECK (last_completed_page >= 0),
+                    content_sha256 TEXT NOT NULL,
+                    context_path TEXT NOT NULL,
+                    payload_json TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (run_id, snapshot_id),
+                    UNIQUE (run_id, batch_id)
+                )
+                """
+            )
+            connection.execute(
+                """
+                INSERT INTO context_snapshots_schema_v15(
+                    snapshot_id, run_id, batch_id, document_id,
+                    document_version_id, source_sha256, last_completed_page,
+                    content_sha256, context_path, payload_json, created_at
+                )
+                SELECT
+                    snapshot_id, run_id, batch_id, document_id,
+                    document_version_id, source_sha256, last_completed_page,
+                    content_sha256, context_path, payload_json, created_at
+                FROM context_snapshots
+                """
+            )
+            connection.execute("DROP TABLE context_snapshots")
+            connection.execute(
+                "ALTER TABLE context_snapshots_schema_v15 "
+                "RENAME TO context_snapshots"
+            )
+            connection.execute(
+                """
+                CREATE TRIGGER complete_requires_durable_state
+                BEFORE UPDATE OF status ON batches
+                WHEN NEW.status = 'COMPLETED' AND (
+                    NOT EXISTS (
+                        SELECT 1 FROM artifacts
+                        WHERE run_id = NEW.run_id
+                          AND batch_id = NEW.batch_id
+                          AND artifact_kind = 'batch_output'
+                          AND byte_size IS NOT NULL
+                    )
+                    OR NOT EXISTS (
+                        SELECT 1 FROM context_snapshots
+                        WHERE run_id = NEW.run_id
+                          AND batch_id = NEW.batch_id
+                    )
+                    OR NOT EXISTS (
+                        SELECT 1 FROM checkpoints
+                        WHERE run_id = NEW.run_id
+                          AND last_completed_batch_id = NEW.batch_id
+                    )
+                )
+                BEGIN
+                    SELECT RAISE(
+                        ABORT,
+                        'COMPLETED requires durable artifacts and checkpoint'
+                    );
+                END
+                """
+            )
+            connection.commit()
+        except Exception:
+            connection.rollback()
+            raise
+
+    @classmethod
+    def _migrate_generated_records_registry(
+        cls,
+        connection: sqlite3.Connection,
+    ) -> None:
+        """Split canonical record identity from run-specific occurrences."""
+
+        primary_key = cls._primary_key_layout(connection, "generated_records")
+        if primary_key == {"run_id": 1, "record_id": 2}:
+            return
+        if primary_key != {"record_id": 1}:
+            raise StateError(
+                "unsupported generated_records primary-key layout during migration"
+            )
+
+        legacy_rows = connection.execute(
+            "SELECT * FROM generated_records ORDER BY run_id, batch_id, record_id"
+        ).fetchall()
+        canonical_payloads: dict[str, tuple[str, str, str, str, str, str]] = {}
+        for row in legacy_rows:
+            batch = connection.execute(
+                """
+                SELECT output_path FROM batches
+                WHERE run_id = ? AND batch_id = ?
+                """,
+                (row["run_id"], row["batch_id"]),
+            ).fetchone()
+            if batch is None or not batch["output_path"]:
+                raise StateError(
+                    "cannot migrate generated record without its batch output"
+                )
+            output_path = Path(str(batch["output_path"]))
+            if not output_path.is_file():
+                raise StateError(
+                    f"cannot migrate generated record; output is missing: {output_path}"
+                )
+            output = load_model(output_path, BatchOutput)
+            records = {
+                record_id: (record, record_type)
+                for record, record_id, record_type in cls._typed_output_records(output)
+            }
+            record_id = str(row["record_id"])
+            located = records.get(record_id)
+            if located is None or located[1] != row["record_type"]:
+                raise StateError(
+                    f"generated record {record_id} is absent from its output artifact"
+                )
+            record, record_type = located
+            payload = record.model_dump(mode="json")  # type: ignore[attr-defined]
+            payload_json = json.dumps(
+                payload,
+                ensure_ascii=False,
+                sort_keys=True,
+                separators=(",", ":"),
+            )
+            canonical = (
+                str(record.document_id),  # type: ignore[attr-defined]
+                str(record.document_version_id),  # type: ignore[attr-defined]
+                str(record.source_sha256),  # type: ignore[attr-defined]
+                record_type,
+                ids.content_hash(payload),
+                payload_json,
+            )
+            prior = canonical_payloads.setdefault(record_id, canonical)
+            if prior != canonical:
+                raise StateError(
+                    f"canonical generated-record collision during migration: {record_id}"
+                )
+
+        try:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute(
+                """
+                CREATE TABLE generated_records_schema_v15 (
+                    run_id TEXT NOT NULL REFERENCES runs(run_id),
+                    batch_id TEXT NOT NULL,
+                    record_id TEXT NOT NULL REFERENCES canonical_records(record_id),
+                    record_type TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (run_id, record_id)
+                )
+                """
+            )
+            for record_id, canonical in canonical_payloads.items():
+                (
+                    document_id,
+                    document_version_id,
+                    source_sha256,
+                    record_type,
+                    payload_sha256,
+                    payload_json,
+                ) = canonical
+                created_at = next(
+                    str(row["created_at"])
+                    for row in legacy_rows
+                    if row["record_id"] == record_id
+                )
+                connection.execute(
+                    """
+                    INSERT OR IGNORE INTO canonical_records(
+                        record_id, document_id, document_version_id,
+                        source_sha256, record_type, payload_sha256,
+                        payload_json, created_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    (
+                        record_id,
+                        document_id,
+                        document_version_id,
+                        source_sha256,
+                        record_type,
+                        payload_sha256,
+                        payload_json,
+                        created_at,
+                    ),
+                )
+            connection.execute(
+                """
+                INSERT INTO generated_records_schema_v15(
+                    run_id, batch_id, record_id, record_type, created_at
+                )
+                SELECT run_id, batch_id, record_id, record_type, created_at
+                FROM generated_records
+                """
+            )
+            connection.execute("DROP TABLE generated_records")
+            connection.execute(
+                "ALTER TABLE generated_records_schema_v15 "
+                "RENAME TO generated_records"
+            )
             connection.commit()
         except Exception:
             connection.rollback()
@@ -1414,7 +1819,22 @@ class PipelineState:
             # evidence, deterministic-ID, or OpenSpan checks.
             from vietchronicle.batch.validation import validate_output_against_packet
 
-            validate_output_against_packet(packet, output, state=self, run_id=run_id)
+            document = connection.execute(
+                """
+                SELECT page_count FROM documents
+                WHERE document_version_id = ?
+                """,
+                (run["document_version_id"],),
+            ).fetchone()
+            if document is None:
+                raise StateError("run source document is missing")
+            validate_output_against_packet(
+                packet,
+                output,
+                state=self,
+                run_id=run_id,
+                source_page_count=int(document["page_count"]),
+            )
             unresolved_reviews = connection.execute(
                 """
                 SELECT COUNT(*) FROM review_items
@@ -1638,6 +2058,24 @@ class PipelineState:
 
         with self.read_connection() as connection:
             return self._require_run(connection, run_id)
+
+    def document_page_count(self, run_id: str) -> int:
+        """Return the immutable source page count registered for a run."""
+
+        with self.read_connection() as connection:
+            row = connection.execute(
+                """
+                SELECT documents.page_count
+                FROM runs
+                JOIN documents
+                  ON documents.document_version_id = runs.document_version_id
+                WHERE runs.run_id = ?
+                """,
+                (run_id,),
+            ).fetchone()
+        if row is None:
+            raise StateError(f"run or source document not found: {run_id}")
+        return int(row["page_count"])
 
     def get_batch(self, run_id: str, batch_id: str) -> sqlite3.Row:
         """Return one batch row."""
@@ -2098,14 +2536,17 @@ class PipelineState:
         item: ReviewItem,
     ) -> None:
         existing = connection.execute(
-            "SELECT * FROM review_items WHERE review_item_id = ?",
-            (item.review_item_id,),
+            """
+            SELECT * FROM review_items
+            WHERE run_id = ? AND review_item_id = ?
+            """,
+            (run_id, item.review_item_id),
         ).fetchone()
         payload = json.dumps(
             item.model_dump(mode="json"), ensure_ascii=False, sort_keys=True
         )
         if existing is not None:
-            if existing["run_id"] != run_id or existing["batch_id"] != item.batch_id:
+            if existing["batch_id"] != item.batch_id:
                 raise ProvenanceMismatchError("review-item ID belongs to another batch")
             if existing["resolved"] and not item.resolved:
                 connection.execute(
@@ -2114,7 +2555,7 @@ class PipelineState:
                     SET reason_code = ?, description = ?, blocking = ?,
                         resolved = 0, resolution_note = NULL, resolved_by = NULL,
                         resolved_at = NULL, payload_json = ?, created_at = ?
-                    WHERE review_item_id = ?
+                    WHERE run_id = ? AND review_item_id = ?
                     """,
                     (
                         item.reason_code,
@@ -2122,6 +2563,7 @@ class PipelineState:
                         int(item.blocking),
                         payload,
                         item.created_at.isoformat(),
+                        run_id,
                         item.review_item_id,
                     ),
                 )
@@ -2133,7 +2575,7 @@ class PipelineState:
                 UPDATE review_items
                 SET reason_code = ?, description = ?, blocking = ?,
                     resolved = ?, created_at = ?
-                WHERE review_item_id = ?
+                WHERE run_id = ? AND review_item_id = ?
                 """,
                 (
                     item.reason_code,
@@ -2141,6 +2583,7 @@ class PipelineState:
                     int(item.blocking),
                     int(item.resolved),
                     item.created_at.isoformat(),
+                    run_id,
                     item.review_item_id,
                 ),
             )
@@ -2323,34 +2766,66 @@ class PipelineState:
         output: BatchOutput,
         created_at: str,
     ) -> None:
-        typed_records: list[tuple[str, str]] = []
-        typed_records.extend((fact.fact_id, "FactUnit") for fact in output.facts)
-        typed_records.extend(
-            (mention.entity_mention_id, "EntityMention")
-            for mention in output.entity_mentions
-        )
-        typed_records.extend(
-            (expression.temporal_expression_id, "TemporalExpression")
-            for expression in output.temporal_expressions
-        )
-        typed_records.extend(
-            (mention.event_mention_id, "EventMention")
-            for mention in output.event_mentions
-        )
-        for record_id, record_type in typed_records:
+        for record, record_id, record_type in PipelineState._typed_output_records(output):
+            payload = record.model_dump(mode="json")  # type: ignore[attr-defined]
+            payload_json = json.dumps(
+                payload,
+                ensure_ascii=False,
+                sort_keys=True,
+                separators=(",", ":"),
+            )
+            payload_sha256 = ids.content_hash(payload)
+            canonical = connection.execute(
+                "SELECT * FROM canonical_records WHERE record_id = ?",
+                (record_id,),
+            ).fetchone()
+            if canonical is None:
+                connection.execute(
+                    """
+                    INSERT INTO canonical_records(
+                        record_id, document_id, document_version_id,
+                        source_sha256, record_type, payload_sha256,
+                        payload_json, created_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    (
+                        record_id,
+                        output.document_id,
+                        output.document_version_id,
+                        output.source_sha256,
+                        record_type,
+                        payload_sha256,
+                        payload_json,
+                        created_at,
+                    ),
+                )
+            elif (
+                canonical["document_id"] != output.document_id
+                or canonical["document_version_id"] != output.document_version_id
+                or canonical["source_sha256"] != output.source_sha256
+                or canonical["record_type"] != record_type
+                or canonical["payload_sha256"] != payload_sha256
+                or canonical["payload_json"] != payload_json
+            ):
+                raise StateError(
+                    f"deterministic canonical-record collision: {record_id}"
+                )
             try:
                 connection.execute(
                     """
                     INSERT INTO generated_records(
-                        record_id, run_id, batch_id, record_type, created_at
+                        run_id, batch_id, record_id, record_type, created_at
                     ) VALUES (?, ?, ?, ?, ?)
                     """,
-                    (record_id, run_id, output.batch_id, record_type, created_at),
+                    (run_id, output.batch_id, record_id, record_type, created_at),
                 )
             except sqlite3.IntegrityError as exc:
                 existing = connection.execute(
-                    "SELECT * FROM generated_records WHERE record_id = ?",
-                    (record_id,),
+                    """
+                    SELECT * FROM generated_records
+                    WHERE run_id = ? AND record_id = ?
+                    """,
+                    (run_id, record_id),
                 ).fetchone()
                 if existing is None or existing["batch_id"] != output.batch_id:
                     raise StateError(

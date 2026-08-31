@@ -3,12 +3,12 @@
 | Field | Value |
 |---|---|
 | Profile ID | `vietchronicle-historical` |
-| Status | **Draft — approval required before product-feature code** |
+| Status | **Draft for product features; local full-corpus data work order active** |
 | Project | VietChronicle |
 | Last reviewed | 2026-07-18 |
 | Scope owner | **Pending assignment** |
 | Blueprint | [`specifications/README.md`](specifications/README.md), version 1.0 |
-| Current authorized milestone | D0 documentation only; F0 → C0 → G1 → R1 are proposed after approval |
+| Current authorized milestone | Local, no-egress source/knowledge extraction WIP for PDF pages 1–2546 under the 2026-07-31 repository-operator directive; canonical publication and product features remain unapproved |
 | D0 decision record | [`docs/D0_DECISION_RECORD.md`](docs/D0_DECISION_RECORD.md), currently `Proposed` |
 
 ## 1. Purpose and applicability rule
@@ -27,9 +27,13 @@ become implementation scope after this profile is accepted. The statuses mean:
 | `Disabled` | Not part of this profile/release boundary. |
 | `Pending decision` | A product, security or architecture choice is missing; only documentation or safe research is allowed. |
 
-Because this profile is currently **Draft**, the only authorized work is
-documentation, investigation and non-destructive foundation assessment. It
-does not authorize implementation merely because a row says `Enabled`.
+Because this profile is currently **Draft**, rows marked `Enabled` do not by
+themselves authorize product-feature implementation. The repository operator's
+2026-07-31 task is a narrow exception for local data processing only: Codex may
+produce restart-safe source and knowledge WIP artifacts for the immutable PDF
+without an external API or corpus egress. This exception does not approve a
+canonical release, retrieval, embeddings, GraphRAG, generation, an API, a UI,
+or unresolved owner-controlled manifest fields.
 
 ### Requirement-facet rule
 
@@ -75,7 +79,8 @@ when architectural, an accepted ADR.
 | Paragraph, hierarchy and footnote reconstruction | `Deferred` | Activate only after extraction quality is measured. |
 | Lexical/BM25 retrieval-only baseline | `Enabled` | First query slice after corpus-grounding artifacts and evaluation fixtures exist. |
 | Dense/vector retrieval and reranking | `Pending decision` | Requires an embedding/provider, vector-store and evaluation decision. |
-| Entity, temporal, EventMention and CanonicalEvent model population | `Pending decision` | Activate if timeline/list/count questions are accepted MVP requirements. |
+| Source-grounded EntityMention, TemporalExpression and EventMention WIP | `Enabled` | Authorized only as evidence-bearing local extraction records in the 2026-07-31 full-corpus work order. Canonical entity resolution, TemporalRecord publication and CanonicalEvent aggregation remain pending. |
+| Structural heading/context carry | `Enabled` | Preserve evidence-backed section/volume/chronicle/dynasty/ruler context during extraction. Canonical hierarchy publication and tree retrieval remain deferred. |
 | Historical hierarchical retrieval | `Deferred` | Depends on hierarchy quality gate. |
 | Generic graph retrieval, GraphRAG and Neo4j | `Disabled` | A historical catalog is not authorization for a generic graph platform. |
 | OCR Hán–Nôm or full-corpus OCR | `Deferred` | Page-quality fallback only; never enable corpus-wide OCR by assumption. |

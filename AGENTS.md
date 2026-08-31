@@ -7,10 +7,12 @@ in `CLAUDE.md`, `PROJECT_PROFILE.md`, applicable accepted ADRs, and the relevant
 design documents. Read `docs/data/CODEX_WORKER_PROTOCOL.md` before operating the
 persistent batch workflow.
 
-These instructions authorize only the bounded, local data-processing workflow
-requested for *Dai Viet Su Ky Toan Thu*. They do not authorize retrieval,
-embeddings, GraphRAG, answer generation, an API, a UI, or full-corpus
-processing.
+The repository operator's 2026-07-31 work order authorizes the bounded, local
+data-processing workflow to process the complete 2,546-page PDF with Codex
+directly, without an external model API. This authorization is limited to
+source/knowledge artifacts and persistent workflow state. It does not approve
+canonical publication, retrieval, embeddings, GraphRAG, answer generation, an
+API, a UI, or any corpus egress.
 
 ## Immutable source and artifact boundaries
 
@@ -22,8 +24,12 @@ processing.
   The first owner may use the legacy `batch_NNNN_NNNN.json` path; an overlapping
   run uses `runs/<run_id>/...` so it cannot overwrite another run's packet,
   page, staged output, or official output.
-- For target pages 26--30, use page 25 only as `context_before` and page 31
-  only as `context_after`.
+- A normal batch contains five target pages. The terminal source batch is
+  pages 2546--2546. Use at most one preceding and one following physical PDF
+  page as non-owning context when those pages exist.
+- Preserve the completed 26--30 pilot as a separate run. The full-corpus run
+  starts at page 1 with an independent checkpoint and context; it must not
+  inherit the pilot checkpoint or its open spans.
 - Do not delete files or directories as part of batch processing.
 - Do not use an LLM API, network service, retrieval system, embedding model,
   graph system, or agent framework in this workflow.
@@ -59,7 +65,8 @@ this order:
 4. Atomically claim exactly one `PENDING` batch.
 5. Read that batch's packet.
 6. Read all `context_before` pages.
-7. Read exactly the five target pages, in page order.
+7. Read the target pages in page order: five normally, or the one-page
+   terminal source batch.
 8. Read all `context_after` pages.
 9. Extract records according to the packet schema and rules.
 10. Write the candidate output to the state-selected sibling
@@ -76,7 +83,10 @@ this order:
 18. In a SQLite transaction, register the artifact and context snapshot, apply
     open-span/review state, advance the checkpoint, and mark the batch complete.
 19. Render `PROGRESS.md` from state.
-20. Stop the successful iteration. Do not start the next batch implicitly.
+20. Stop the successful iteration. A bounded outer Codex session may begin the
+    next iteration only after re-reading this file, the current projection,
+    and SQLite. It must stop immediately on review or failure and must never
+    claim more than one batch at a time.
 
 The `prepare-only` and `validate-and-commit` commands may pause and resume one
 logical iteration. They must preserve the original claim; resumption is not a
@@ -155,12 +165,22 @@ memory, MCP resource, or activation of `FR-AGT-*`/`FR-MEM-*`. A "Codex worker"
 here means a constrained processor following this file, not a product agent
 capability.
 
-## Pilot and test limits
+## Full-corpus execution and test limits
 
-The only data pilot in this milestone is target pages 26--30 with context pages
-25 and 31. Pages 1, 3, and 5 may be checked independently for extraction
-diagnostics, but are not additional knowledge batches. Stop after the pilot;
-do not process the next batch.
+The completed target-pages 26--30 pilot remains immutable regression evidence.
+The authorized production work-in-progress is a separate run over physical PDF
+pages 1--2546, scheduled as 509 five-page batches plus the terminal
+2546--2546 batch. Process it sequentially with direct Codex extraction only;
+the local Python orchestrator does not call or impersonate a model.
+
+Pages 1, 2, and 4 have no native text but contain cover/title imagery. They
+remain source artifacts with explicit extraction warnings and do not justify
+invented text or historical FactUnits. Any later native-text gap or ambiguous
+source content must enter review rather than being silently skipped.
+
+The full run is finite. Stop on `REVIEW_REQUIRED`, `FAILED_RETRYABLE`, or
+`FAILED_TERMINAL`; never skip a blocking batch to make the dashboard advance.
+The final source batch cannot complete with an unreviewed outgoing OpenSpan.
 
 Tests must use temporary directories, must not write to real `data/`, and must
 not require the network.

@@ -186,17 +186,27 @@ this milestone:
 Future serving artifacts must pin canonical record hashes and remain fully
 rebuildable.
 
-## 8. Full-corpus gate
+## 8. Full-corpus work-in-progress and publication gates
 
-Processing pages beyond the bounded pilot requires all of the following:
+The 2026-07-31 repository-operator directive authorizes a local, no-egress
+work-in-progress run over physical PDF pages 1--2546. It does not turn the
+`PROPOSED` source manifest into an accepted corpus contract and does not
+authorize a canonical data release.
+
+Each real batch may proceed only while all executable gates hold:
 
 1. state-machine security regressions pass;
-2. source manifest identity and owner-controlled fields are approved;
-3. parser/coordinate contract and fixed extraction flags are accepted;
-4. precise typed SourceSpan quality is manually sampled;
-5. batch retry, crash recovery, run isolation and review stops pass; and
-6. repository instructions explicitly authorize a bounded full-corpus
-   milestone.
+2. immutable source SHA-256 and page count match the registered document;
+3. native extraction flags remain fixed and image-only/native-text gaps are
+   explicit warnings rather than invented text;
+4. every emitted knowledge record uses a precise, typed, exactly sliceable
+   SourceSpan;
+5. retry, crash recovery, run isolation, terminal-short-batch, deterministic
+   canonical-record reuse, and review-stop tests pass; and
+6. direct Codex performs one finite iteration at a time without an external
+   API or corpus egress.
 
-Until then, the architecture and tests may advance, but no worker processes the
-next real batch implicitly.
+Canonical publication remains blocked until the owner-controlled edition,
+rights, classification, retention, parser/coordinate, and release-manifest
+decisions are accepted. The WIP run must not fabricate those values or emit a
+`DataReleaseManifest` while they remain pending.

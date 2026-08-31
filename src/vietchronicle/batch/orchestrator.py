@@ -62,14 +62,12 @@ class LoopOptions:
     context_after: int = 1
 
     def validate(self) -> None:
-        """Reject unbounded or non-five-page workflow options."""
+        """Reject unbounded options while permitting one terminal short batch."""
 
         if self.start_page < 1 or self.end_page < self.start_page:
             raise ValueError("invalid start/end page range")
         if self.batch_size != 5:
             raise ValueError("persistent workflow batch_size must be exactly 5")
-        if (self.end_page - self.start_page + 1) % self.batch_size != 0:
-            raise ValueError("bounded range must contain complete five-page batches")
         if self.max_batches < 1:
             raise ValueError("max_batches must be >= 1")
         if not self.worker_id.strip():
@@ -139,7 +137,10 @@ def dry_run_result(
         options.batch_size,
         "1.0.0",
     )
-    first_end = options.start_page + options.batch_size - 1
+    first_end = min(
+        options.end_page,
+        options.start_page + options.batch_size - 1,
+    )
     current_batch_id = ids.batch_id(options.start_page, first_end)
     if paths.database.is_file():
         state = PipelineState(paths.database)
