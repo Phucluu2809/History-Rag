@@ -14,6 +14,13 @@ source/knowledge artifacts and persistent workflow state. It does not approve
 canonical publication, retrieval, embeddings, GraphRAG, answer generation, an
 API, a UI, or any corpus egress.
 
+The repository operator's 2026-09-03 follow-up authorizes one additional,
+narrow serving artifact: a local, rebuildable Neo4j structural projection
+derived from the source-backed table-of-contents prototype. SQLite and the
+validated JSON artifacts remain authoritative. This exception does not approve
+semantic graph inference, GraphRAG, embeddings, retrieval, external services,
+canonical publication, or corpus egress.
+
 ## Immutable source and artifact boundaries
 
 - Treat `data/raw/documents/Dai-viet-su-ki-toan-thu.pdf` as immutable.
@@ -32,7 +39,8 @@ API, a UI, or any corpus egress.
   inherit the pilot checkpoint or its open spans.
 - Do not delete files or directories as part of batch processing.
 - Do not use an LLM API, network service, retrieval system, embedding model,
-  graph system, or agent framework in this workflow.
+  semantic graph system, or agent framework in this workflow. The only graph
+  exception is the local TOC structural projection authorized above.
 
 ## State authority
 

@@ -5,40 +5,59 @@
   "current_dynasty": null,
   "current_regnal_era": null,
   "current_ruler": null,
-  "current_section": "Mục lục",
+  "current_section": "LỜI NHÀ XUẤT BẢN",
   "current_volume": null,
   "document_id": "document-dvsktt",
   "document_version_id": "document-version-66aaeef47228c52e0cea",
-  "evidence": [
-    {
-      "document_id": "document-dvsktt",
-      "document_version_id": "document-version-66aaeef47228c52e0cea",
-      "end_char": 202,
-      "extractor_name": "vietchronicle-persistent-batch",
-      "extractor_version": "1.0.0",
-      "normalized_text": "Mục lục",
-      "page_number": 5,
-      "raw_text": "Mục lục",
-      "schema_version": "1.0",
-      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
-      "source_type": "heading",
-      "span_id": "span-cde384930e7394c173aa",
-      "start_char": 195
-    }
-  ],
+  "evidence": [],
   "extractor_name": "vietchronicle-persistent-batch",
   "extractor_version": "1.0.0",
-  "last_completed_page": 5,
-  "last_fact_id": null,
-  "next_page": 6,
+  "last_completed_page": 15,
+  "last_fact_id": "fact-bb58407e03b1941c648b",
+  "next_page": 16,
   "normalization_decisions": [
     "Unicode NFC and line-ending normalization only; no source-content repair."
   ],
-  "open_spans": [],
+  "open_spans": [
+    {
+      "continuation_expected_page": 16,
+      "document_id": "document-dvsktt",
+      "document_version_id": "document-version-66aaeef47228c52e0cea",
+      "evidence": [
+        {
+          "document_id": "document-dvsktt",
+          "document_version_id": "document-version-66aaeef47228c52e0cea",
+          "end_char": 802,
+          "extractor_name": "vietchronicle-persistent-batch",
+          "extractor_version": "1.0.0",
+          "normalized_text": "Sau khi đề nghị trên được chấp nhận, một Hội\nđồng chỉ đạo đã được thành lập, gồm:\nChủ\ntịch:\n- Giáo sư Viện sĩ Nguyễn\nKhánh Toàn\nỦy\nviên:\n- Giáo sư sử học Phan Huy\nLê,\n\n- Giám đốc kiêm Tổng biên\ntập Nhà xuất bản Khoa học xã",
+          "page_number": 15,
+          "raw_text": "Sau khi đề nghị trên được chấp nhận, một Hội\nđồng chỉ đạo đã được thành lập, gồm:\nChủ\ntịch:\n- Giáo sư Viện sĩ Nguyễn\nKhánh Toàn\nỦy\nviên:\n- Giáo sư sử học Phan Huy\nLê,\n \n- Giám đốc kiêm Tổng biên\ntập Nhà xuất bản Khoa học xã",
+          "schema_version": "1.0",
+          "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+          "source_type": "editorial_note",
+          "span_id": "span-1c8c13694db732c4d24e",
+          "start_char": 579
+        }
+      ],
+      "extractor_name": "vietchronicle-persistent-batch",
+      "extractor_version": "1.0.0",
+      "last_seen_page": 15,
+      "open_span_id": "open-span-ca0d67f66deeed39b417",
+      "originating_batch_id": "batch-dvsktt-0011-0015",
+      "raw_fragment": "Giám đốc kiêm Tổng biên\ntập Nhà xuất bản Khoa học xã",
+      "resolved_by_batch_id": null,
+      "schema_version": "1.0",
+      "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+      "span_kind": "editorial_note",
+      "start_page": 15,
+      "status": "OPEN"
+    }
+  ],
   "review_notes": [
-    "PDF pages 1, 2, and 4 contain locally inspected cover/title imagery but no native text; no historical FactUnit was emitted."
+    "Bố cục bản Chính Hòa 19 quyển khác mục lục điều hướng ebook 22 quyển; không gộp tự động."
   ],
   "schema_version": "1.0",
   "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
-  "updated_at": "2026-07-30T23:19:03.960436Z"
+  "updated_at": "2026-09-02T23:26:41.541744Z"
 }

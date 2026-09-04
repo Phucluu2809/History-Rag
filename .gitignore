@@ -19,3 +19,7 @@ data/knowledge/batches/batch_*.json
 data/knowledge/batches/runs/
 data/state/*.sqlite-wal
 data/state/*.sqlite-shm
+
+# Rebuildable local graph runtime and Neo4j serving projections.
+.local-tools/
+data/indexes/neo4j/

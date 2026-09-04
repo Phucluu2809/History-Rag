@@ -8,7 +8,7 @@
 | Last reviewed | 2026-07-18 |
 | Scope owner | **Pending assignment** |
 | Blueprint | [`specifications/README.md`](specifications/README.md), version 1.0 |
-| Current authorized milestone | Local, no-egress source/knowledge extraction WIP for PDF pages 1–2546 under the 2026-07-31 repository-operator directive; canonical publication and product features remain unapproved |
+| Current authorized milestone | Local, no-egress source/knowledge extraction WIP for PDF pages 1–2546 under the 2026-07-31 repository-operator directive, plus a rebuildable local TOC structural Neo4j projection under the 2026-09-03 follow-up; canonical publication and other product features remain unapproved |
 | D0 decision record | [`docs/D0_DECISION_RECORD.md`](docs/D0_DECISION_RECORD.md), currently `Proposed` |
 
 ## 1. Purpose and applicability rule
@@ -82,7 +82,8 @@ when architectural, an accepted ADR.
 | Source-grounded EntityMention, TemporalExpression and EventMention WIP | `Enabled` | Authorized only as evidence-bearing local extraction records in the 2026-07-31 full-corpus work order. Canonical entity resolution, TemporalRecord publication and CanonicalEvent aggregation remain pending. |
 | Structural heading/context carry | `Enabled` | Preserve evidence-backed section/volume/chronicle/dynasty/ruler context during extraction. Canonical hierarchy publication and tree retrieval remain deferred. |
 | Historical hierarchical retrieval | `Deferred` | Depends on hierarchy quality gate. |
-| Generic graph retrieval, GraphRAG and Neo4j | `Disabled` | A historical catalog is not authorization for a generic graph platform. |
+| Local TOC structural Neo4j projection | `Enabled` by narrow operator directive | Rebuildable local projection of source-backed Book/Series/Volume/Page/SourceSpan structure only; SQLite and validated JSON remain authoritative. |
+| Generic graph retrieval and GraphRAG | `Disabled` | The local structural projection is not authorization for semantic graph inference, retrieval or GraphRAG. |
 | OCR Hán–Nôm or full-corpus OCR | `Deferred` | Page-quality fallback only; never enable corpus-wide OCR by assumption. |
 | Visual retrieval over the entire corpus | `Disabled` | Separate from later PDF evidence highlighting. |
 | LLM answer generation, claim verification and abstention | `Deferred` | Activate only after retrieval-only evidence/citation evaluation passes and provider policy is approved. |
@@ -92,7 +93,7 @@ when architectural, an accepted ADR.
 | Multi-tenant, RBAC and document ACL | `Pending decision` | Do not infer single-tenant or multi-tenant semantics from the current corpus. |
 | Code intelligence | `Disabled` | Outside historical-RAG product scope. |
 | Agents, LangGraph, MCP and durable memory | `Disabled` | No approved use case; keep deterministic workflows first. |
-| Distributed workers, queue, cloud scale-out and Neo4j | `Disabled` | Reconsider only after an approved scale/SLO requirement. |
+| Distributed workers, queue and cloud scale-out | `Disabled` | Reconsider only after an approved scale/SLO requirement. |
 | Evaluation, regression fixtures and provenance checks | `Enabled` | Begin with deterministic pilot fixtures and evidence checks. |
 
 ## 4. Project requirements and blueprint facets

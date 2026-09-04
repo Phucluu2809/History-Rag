@@ -15,14 +15,14 @@
 | Source SHA-256 | 46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2 |
 | Projection status | SYNCHRONIZED |
 | Active batch | none |
-| Batch statuses | COMPLETED: 1, PENDING: 509 |
-| State updated at | 2026-07-30T23:19:09.520770+00:00 |
+| Batch statuses | COMPLETED: 3, PENDING: 507 |
+| State updated at | 2026-09-02T23:28:19.245134+00:00 |
 
 ## 2. Current structural context
 
 | Field | Value |
 | --- | --- |
-| Section | Mục lục |
+| Section | LỜI NHÀ XUẤT BẢN |
 | Volume | — |
 | Chronicle | — |
 | Dynasty | — |
@@ -33,17 +33,17 @@
 
 | Last completed page | Next page | Last batch | Last fact ID |
 | --- | --- | --- | --- |
-| 5 | 6 | batch-dvsktt-0001-0005 | — |
+| 15 | 16 | batch-dvsktt-0011-0015 | fact-bb58407e03b1941c648b |
 
 ## 4. Next pending batch
 
 | Batch | Pages | Status | Attempts |
 | --- | --- | --- | --- |
-| batch-dvsktt-0006-0010 | 6–10 | PENDING | 0 |
+| batch-dvsktt-0016-0020 | 16–20 | PENDING | 0 |
 
 ## 5. Completed batch count
 
-**1 of 510 scheduled batches completed.**
+**3 of 510 scheduled batches completed.**
 
 ## 6. Review-required batches
 
@@ -55,7 +55,9 @@ _None._
 
 ## 8. Open spans
 
-_None._
+| State | Open span ID | Kind | Start | Last seen | Continue at | Origin |
+| --- | --- | --- | --- | --- | --- | --- |
+| ACTIVE | open-span-ca0d67f66deeed39b417 | editorial_note | 15 | 15 | 16 | batch-dvsktt-0011-0015 |
 
 ## 9. Current active entities
 
@@ -65,11 +67,16 @@ _None._
 
 | At | Batch | From | To | Worker | Note |
 | --- | --- | --- | --- | --- | --- |
-| 2026-07-30T23:19:09.521767+00:00 | batch-dvsktt-0001-0005 | VALIDATED | COMPLETED | codex-direct | artifacts, context snapshot, and checkpoint committed |
-| 2026-07-30T23:19:09.490942+00:00 | batch-dvsktt-0001-0005 | EXTRACTED | VALIDATED | codex-direct | evidence, ownership, identity, and OpenSpan validation passed |
-| 2026-07-30T23:19:09.462658+00:00 | batch-dvsktt-0001-0005 | PROCESSING | EXTRACTED | codex-direct | candidate output passed Pydantic schema validation |
-| 2026-07-30T23:17:52.859129+00:00 | batch-dvsktt-0001-0005 | CLAIMED | PROCESSING | codex-direct | batch packet prepared without LLM |
-| 2026-07-30T23:17:52.598868+00:00 | batch-dvsktt-0001-0005 | PENDING | CLAIMED | codex-direct | atomic claim |
+| 2026-09-02T23:28:19.247212+00:00 | batch-dvsktt-0011-0015 | VALIDATED | COMPLETED | codex-direct | artifacts, context snapshot, and checkpoint committed |
+| 2026-09-02T23:28:19.204875+00:00 | batch-dvsktt-0011-0015 | EXTRACTED | VALIDATED | codex-direct | evidence, ownership, identity, and OpenSpan validation passed |
+| 2026-09-02T23:28:19.172531+00:00 | batch-dvsktt-0011-0015 | PROCESSING | EXTRACTED | codex-direct | candidate output passed Pydantic schema validation |
+| 2026-09-02T23:26:41.777908+00:00 | batch-dvsktt-0011-0015 | CLAIMED | PROCESSING | codex-direct | batch packet prepared without LLM |
+| 2026-09-02T23:26:41.541744+00:00 | batch-dvsktt-0011-0015 | PENDING | CLAIMED | codex-direct | atomic claim |
+| 2026-09-02T23:25:52.009704+00:00 | batch-dvsktt-0006-0010 | VALIDATED | COMPLETED | codex-direct | artifacts, context snapshot, and checkpoint committed |
+| 2026-09-02T23:25:51.966826+00:00 | batch-dvsktt-0006-0010 | EXTRACTED | VALIDATED | codex-direct | evidence, ownership, identity, and OpenSpan validation passed |
+| 2026-09-02T23:25:51.933866+00:00 | batch-dvsktt-0006-0010 | PROCESSING | EXTRACTED | codex-direct | candidate output passed Pydantic schema validation |
+| 2026-07-30T23:20:05.633028+00:00 | batch-dvsktt-0006-0010 | CLAIMED | PROCESSING | codex-direct | batch packet prepared without LLM |
+| 2026-07-30T23:20:05.393501+00:00 | batch-dvsktt-0006-0010 | PENDING | CLAIMED | codex-direct | atomic claim |
 
 ## 11. Validation summary
 

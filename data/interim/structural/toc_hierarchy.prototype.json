@@ -1,0 +1,426 @@
+{
+  "book_title": "Đại Việt Sử Ký Toàn Thư",
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "hierarchy_id": "toc-hierarchy-f9ebc45efd86cff42cb5",
+  "schema_version": "0.1-prototype",
+  "source_packet_hashes": [
+    "6a4c00d1ceb19090a3dce1f32cdb378c354bc36b962d8c6b2e645477792ed828",
+    "523632ffdc2fefc56663c96d385bfcef4a72582a8c0070b4c5c709c4893ab61f"
+  ],
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "status": "PROTOTYPE",
+  "toc_physical_pages": [
+    5,
+    6,
+    7
+  ],
+  "volumes": [
+    {
+      "description": "Hồng Bàng, An Dương Vương",
+      "entry_id": "toc-volume-072bf566d3a9cc392027",
+      "evidence_span_ids": [
+        "span-97fe3ed42fe51e2f8f0b"
+      ],
+      "part_numbers": [],
+      "period_text": null,
+      "series": "Ngoại Kỷ Toàn Thư",
+      "source_pages": [
+        5
+      ],
+      "volume_number": 1
+    },
+    {
+      "description": "Kỷ Nhà Triệu (207 - 110 TCN)",
+      "entry_id": "toc-volume-1ca60e1af9eb0859a70f",
+      "evidence_span_ids": [
+        "span-97fe3ed42fe51e2f8f0b"
+      ],
+      "part_numbers": [],
+      "period_text": "207 - 110 TCN",
+      "series": "Ngoại Kỷ Toàn Thư",
+      "source_pages": [
+        5
+      ],
+      "volume_number": 2
+    },
+    {
+      "description": "Kỷ Thuộc Hán (110 TCN - 226)",
+      "entry_id": "toc-volume-f623c5ff89c387d260b8",
+      "evidence_span_ids": [
+        "span-97fe3ed42fe51e2f8f0b"
+      ],
+      "part_numbers": [],
+      "period_text": "110 TCN - 226",
+      "series": "Ngoại Kỷ Toàn Thư",
+      "source_pages": [
+        5
+      ],
+      "volume_number": 3
+    },
+    {
+      "description": "Thuộc Tấn - Tống - Tề - Lương. Lý Nam Đế (227 - 602)",
+      "entry_id": "toc-volume-0e5fd04cd0612954de88",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "227 - 602",
+      "series": "Ngoại Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 4
+    },
+    {
+      "description": "Thuộc Tuỳ - Đường. Nhà Ngô (603 - 967)",
+      "entry_id": "toc-volume-a12434338d1cabe4562b",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "603 - 967",
+      "series": "Ngoại Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 5
+    },
+    {
+      "description": "Nhà Đinh. Nhà Tiền Lê (968 - 1009)",
+      "entry_id": "toc-volume-e94fc23012536e809c1e",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "968 - 1009",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 1
+    },
+    {
+      "description": "Nhà Lý (1009 - 1054)",
+      "entry_id": "toc-volume-34acb7519541e56285b4",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1009 - 1054",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 2
+    },
+    {
+      "description": "Nhà Lý (1054 - 1138)",
+      "entry_id": "toc-volume-c8fe4c013cdd0ff62394",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1054 - 1138",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 3
+    },
+    {
+      "description": "Nhà Lý (1138 - 1225)",
+      "entry_id": "toc-volume-52deeb803fb20e9f4a27",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1138 - 1225",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 4
+    },
+    {
+      "description": "Nhà Trần (1225 - 1293) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-a19c781a100ff40b229a",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1225 - 1293",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 5
+    },
+    {
+      "description": "Nhà Trần (1294 - 1329)",
+      "entry_id": "toc-volume-a542282212fc19cf6d0d",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1294 - 1329",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 6
+    },
+    {
+      "description": "Nhà Trần (1330 - 1377)",
+      "entry_id": "toc-volume-0ab5fbb1c17e1922cb92",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1330 - 1377",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 7
+    },
+    {
+      "description": "Nhà Trần. Nhà Hồ (1378 - 1406)",
+      "entry_id": "toc-volume-21dc2266d864c99a2c76",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1378 - 1406",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 8
+    },
+    {
+      "description": "Nhà Hậu Trần (1407 - 1417)",
+      "entry_id": "toc-volume-8234ecdc79e811a21a4e",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [],
+      "period_text": "1407 - 1417",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 9
+    },
+    {
+      "description": "Khởi nghĩa Lam Sơn. Nhà Hậu Lê (1418 - 1433) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-d3dad42b5933afa12cc5",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1418 - 1433",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 10
+    },
+    {
+      "description": "Nhà Hậu Lê (1433 - 1459) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-c1d34a5ff20ff36c4fa9",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1433 - 1459",
+      "series": "Bản Kỷ Toàn Thư",
+      "source_pages": [
+        6
+      ],
+      "volume_number": 11
+    },
+    {
+      "description": "Nhà Hậu Lê (1460 - 1472) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-0efef3695118eb280380",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155",
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1460 - 1472",
+      "series": "Bản Kỷ Thực Lục",
+      "source_pages": [
+        6,
+        7
+      ],
+      "volume_number": 12
+    },
+    {
+      "description": "Nhà Hậu Lê (1473 - 1497) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-5244a0c869d9c45e5ba9",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1473 - 1497",
+      "series": "Bản Kỷ Thực Lục",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 13
+    },
+    {
+      "description": "Nhà Hậu Lê (1497 - 1509)",
+      "entry_id": "toc-volume-79c7dfb0ea277e05d1e9",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1497 - 1509",
+      "series": "Bản Kỷ Thực Lục",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 14
+    },
+    {
+      "description": "Nhà Hậu Lê. Nhà Mạc (1509 - 1532) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-9aff7c7c6948c8f28ced",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1509 - 1532",
+      "series": "Bản Kỷ Thực Lục",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 15
+    },
+    {
+      "description": "Nhà Hậu Lê. Nhà Mạc (1533 - 1572)",
+      "entry_id": "toc-volume-b79f2289556cab2b6979",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1533 - 1572",
+      "series": "Bản Kỷ Thực Lục",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 16
+    },
+    {
+      "description": "Nhà Hậu Lê. Nhà Mạc (1573 - 1599) ... Phần 1 ... Phần 2",
+      "entry_id": "toc-volume-006871bd899e1a81d5bf",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [
+        1,
+        2
+      ],
+      "period_text": "1573 - 1599",
+      "series": "Bản Kỷ Tục Biên",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 17
+    },
+    {
+      "description": "Vua Lê chúa Trịnh (1600 - 1662)",
+      "entry_id": "toc-volume-6073c508f8fdd397383d",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1600 - 1662",
+      "series": "Bản Kỷ Tục Biên",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 18
+    },
+    {
+      "description": "Vua Lê chúa Trịnh (1663 - 1675)",
+      "entry_id": "toc-volume-683e2a24ac07820cb262",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1663 - 1675",
+      "series": "Bản Kỷ Tục Biên",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 19
+    },
+    {
+      "description": "Vua Lê chúa Trịnh (1600 - 1619)",
+      "entry_id": "toc-volume-dad5106720fccd24610a",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1600 - 1619",
+      "series": "Bản Kỷ Tục Biên",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 20
+    },
+    {
+      "description": "Vua Lê chúa Trịnh (1620 - 1643)",
+      "entry_id": "toc-volume-f15a2e7acd11a8072f71",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1620 - 1643",
+      "series": "Bản Kỷ Tục Biên",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 21
+    },
+    {
+      "description": "(1655 - 1656)",
+      "entry_id": "toc-volume-78b74cde4141ec733e05",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "part_numbers": [],
+      "period_text": "1655 - 1656",
+      "series": "Bản Kỷ Tục Biên",
+      "source_pages": [
+        7
+      ],
+      "volume_number": 22
+    }
+  ],
+  "warnings": [
+    "Prototype only; it is not a canonical hierarchy publication.",
+    "Period text is preserved verbatim and is not normalized into historical years.",
+    "Descriptions may contain ebook part labels and require review before graph export."
+  ]
+}

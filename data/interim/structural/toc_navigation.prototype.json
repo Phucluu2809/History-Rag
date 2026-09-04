@@ -1,0 +1,420 @@
+{
+  "destinations": [
+    {
+      "destination_pages": [
+        25
+      ],
+      "entry_id": "toc-volume-072bf566d3a9cc392027",
+      "page_end": 44,
+      "page_start": 25,
+      "toc_link_page": 5
+    },
+    {
+      "destination_pages": [
+        45
+      ],
+      "entry_id": "toc-volume-1ca60e1af9eb0859a70f",
+      "page_end": 75,
+      "page_start": 45,
+      "toc_link_page": 5
+    },
+    {
+      "destination_pages": [
+        76
+      ],
+      "entry_id": "toc-volume-f623c5ff89c387d260b8",
+      "page_end": 97,
+      "page_start": 76,
+      "toc_link_page": 5
+    },
+    {
+      "destination_pages": [
+        98
+      ],
+      "entry_id": "toc-volume-0e5fd04cd0612954de88",
+      "page_end": 139,
+      "page_start": 98,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        140
+      ],
+      "entry_id": "toc-volume-a12434338d1cabe4562b",
+      "page_end": 187,
+      "page_start": 140,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        188
+      ],
+      "entry_id": "toc-volume-e94fc23012536e809c1e",
+      "page_end": 252,
+      "page_start": 188,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        253
+      ],
+      "entry_id": "toc-volume-34acb7519541e56285b4",
+      "page_end": 326,
+      "page_start": 253,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        327
+      ],
+      "entry_id": "toc-volume-c8fe4c013cdd0ff62394",
+      "page_end": 409,
+      "page_start": 327,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        410
+      ],
+      "entry_id": "toc-volume-52deeb803fb20e9f4a27",
+      "page_end": 476,
+      "page_start": 410,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        477,
+        534
+      ],
+      "entry_id": "toc-volume-a19c781a100ff40b229a",
+      "page_end": 602,
+      "page_start": 477,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        603
+      ],
+      "entry_id": "toc-volume-a542282212fc19cf6d0d",
+      "page_end": 701,
+      "page_start": 603,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        702
+      ],
+      "entry_id": "toc-volume-0ab5fbb1c17e1922cb92",
+      "page_end": 794,
+      "page_start": 702,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        795
+      ],
+      "entry_id": "toc-volume-21dc2266d864c99a2c76",
+      "page_end": 896,
+      "page_start": 795,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        897
+      ],
+      "entry_id": "toc-volume-8234ecdc79e811a21a4e",
+      "page_end": 946,
+      "page_start": 897,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        947,
+        1035
+      ],
+      "entry_id": "toc-volume-d3dad42b5933afa12cc5",
+      "page_end": 1087,
+      "page_start": 947,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        1088,
+        1191
+      ],
+      "entry_id": "toc-volume-c1d34a5ff20ff36c4fa9",
+      "page_end": 1262,
+      "page_start": 1088,
+      "toc_link_page": 6
+    },
+    {
+      "destination_pages": [
+        1263,
+        1338
+      ],
+      "entry_id": "toc-volume-0efef3695118eb280380",
+      "page_end": 1406,
+      "page_start": 1263,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        1407
+      ],
+      "entry_id": "toc-volume-5244a0c869d9c45e5ba9",
+      "page_end": 1481,
+      "page_start": 1407,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        1482
+      ],
+      "entry_id": "toc-volume-79c7dfb0ea277e05d1e9",
+      "page_end": 1576,
+      "page_start": 1482,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        1577,
+        1635
+      ],
+      "entry_id": "toc-volume-9aff7c7c6948c8f28ced",
+      "page_end": 1712,
+      "page_start": 1577,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        1713
+      ],
+      "entry_id": "toc-volume-b79f2289556cab2b6979",
+      "page_end": 1775,
+      "page_start": 1713,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        1776,
+        1850
+      ],
+      "entry_id": "toc-volume-006871bd899e1a81d5bf",
+      "page_end": 1899,
+      "page_start": 1776,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        1900
+      ],
+      "entry_id": "toc-volume-6073c508f8fdd397383d",
+      "page_end": 2010,
+      "page_start": 1900,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        2011
+      ],
+      "entry_id": "toc-volume-683e2a24ac07820cb262",
+      "page_end": 2084,
+      "page_start": 2011,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        2085
+      ],
+      "entry_id": "toc-volume-dad5106720fccd24610a",
+      "page_end": 2124,
+      "page_start": 2085,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        2125
+      ],
+      "entry_id": "toc-volume-f15a2e7acd11a8072f71",
+      "page_end": 2172,
+      "page_start": 2125,
+      "toc_link_page": 7
+    },
+    {
+      "destination_pages": [
+        2173
+      ],
+      "entry_id": "toc-volume-78b74cde4141ec733e05",
+      "page_end": null,
+      "page_start": 2173,
+      "toc_link_page": 7
+    }
+  ],
+  "document_id": "document-dvsktt",
+  "document_version_id": "document-version-66aaeef47228c52e0cea",
+  "hierarchy_id": "toc-hierarchy-f9ebc45efd86cff42cb5",
+  "navigation_map_id": "toc-navigation-1d1c179305f67c89ee65",
+  "schema_version": "0.1-prototype",
+  "sections": [
+    {
+      "entry_id": "toc-volume-a19c781a100ff40b229a",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 1,
+      "page_end": 533,
+      "page_start": 477,
+      "section_id": "toc-section-53f9f4eb5c490411b112",
+      "title": "Phần 1"
+    },
+    {
+      "entry_id": "toc-volume-a19c781a100ff40b229a",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 2,
+      "page_end": 602,
+      "page_start": 534,
+      "section_id": "toc-section-a4df4537810bfb47813b",
+      "title": "Phần 2"
+    },
+    {
+      "entry_id": "toc-volume-d3dad42b5933afa12cc5",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 1,
+      "page_end": 1034,
+      "page_start": 947,
+      "section_id": "toc-section-05498e05607507efbee6",
+      "title": "Phần 1"
+    },
+    {
+      "entry_id": "toc-volume-d3dad42b5933afa12cc5",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 2,
+      "page_end": 1087,
+      "page_start": 1035,
+      "section_id": "toc-section-cefa0f53001a684e7ac0",
+      "title": "Phần 2"
+    },
+    {
+      "entry_id": "toc-volume-c1d34a5ff20ff36c4fa9",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 1,
+      "page_end": 1190,
+      "page_start": 1088,
+      "section_id": "toc-section-4ca5ab8a6105b657aaa7",
+      "title": "Phần 1"
+    },
+    {
+      "entry_id": "toc-volume-c1d34a5ff20ff36c4fa9",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 2,
+      "page_end": 1262,
+      "page_start": 1191,
+      "section_id": "toc-section-e58287565ff8483913a9",
+      "title": "Phần 2"
+    },
+    {
+      "entry_id": "toc-volume-0efef3695118eb280380",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155",
+        "span-8138938386b689571ff2"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 1,
+      "page_end": 1337,
+      "page_start": 1263,
+      "section_id": "toc-section-fd7c5c4580e36d842f3c",
+      "title": "Phần 1"
+    },
+    {
+      "entry_id": "toc-volume-0efef3695118eb280380",
+      "evidence_span_ids": [
+        "span-eab6a1b34d29e3fa4155",
+        "span-8138938386b689571ff2"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 2,
+      "page_end": 1406,
+      "page_start": 1338,
+      "section_id": "toc-section-28b99a89c60fdfb241ba",
+      "title": "Phần 2"
+    },
+    {
+      "entry_id": "toc-volume-9aff7c7c6948c8f28ced",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 1,
+      "page_end": 1634,
+      "page_start": 1577,
+      "section_id": "toc-section-5c59e992a2e84a2d271f",
+      "title": "Phần 1"
+    },
+    {
+      "entry_id": "toc-volume-9aff7c7c6948c8f28ced",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 2,
+      "page_end": 1712,
+      "page_start": 1635,
+      "section_id": "toc-section-8f24204bb2263a2fc9ad",
+      "title": "Phần 2"
+    },
+    {
+      "entry_id": "toc-volume-006871bd899e1a81d5bf",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 1,
+      "page_end": 1849,
+      "page_start": 1776,
+      "section_id": "toc-section-ce42fe8ef4d69b9dfc77",
+      "title": "Phần 1"
+    },
+    {
+      "entry_id": "toc-volume-006871bd899e1a81d5bf",
+      "evidence_span_ids": [
+        "span-8138938386b689571ff2"
+      ],
+      "kind": "EBOOK_PART",
+      "number": 2,
+      "page_end": 1899,
+      "page_start": 1850,
+      "section_id": "toc-section-bcda784ecb1bc2c73889",
+      "title": "Phần 2"
+    }
+  ],
+  "source_page_count": 2546,
+  "source_sha256": "46eb5712a40ab0a0a8d1801486faef987db8a7d366320ba0c22bb5ebe286c4e2",
+  "status": "PROTOTYPE",
+  "toc_physical_pages": [
+    5,
+    6,
+    7
+  ],
+  "warnings": [
+    "Ranges come from ebook navigation links, not inferred printed page numbers.",
+    "The final volume page_end remains unknown until a later structural boundary is reviewed.",
+    "Navigation TOC and scholarly 1697 structure are separate views and must not be silently merged.",
+    "Skipped ebook-part sections for toc-volume-5244a0c869d9c45e5ba9: 2 labels but 1 destination links."
+  ]
+}
